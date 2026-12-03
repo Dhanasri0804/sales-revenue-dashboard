@@ -1,0 +1,601 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,Product_ID,Product_Name,Category,Quantity,Unit_Price,Discount,Revenue,Cost,Profit,Region,City,Payment_Method,Order_Status
+ORD-10402,2024-01-01,C050,Vikram Reddy,P101,Laptop,Electronics,1,52362.44,0.1,47126.2,39600.0,7526.2,East,Kolkata,UPI,Cancelled
+ORD-10402,2024-01-01,C050,Vikram Reddy,P201,Office Chair,Furniture,5,7463.36,0.1,33585.12,22500.0,11085.12,East,Kolkata,UPI,Cancelled
+ORD-10083,2024-01-02,C001,Aarav Sharma,P302,Pen Set,Stationery,3,411.22,0.1,1110.29,480.0,630.29,North,Jaipur,UPI,Completed
+ORD-10087,2024-01-05,C017,Rohan Iyer,P502,Air Fryer,Appliances,4,7248.84,0.0,28995.36,18480.0,10515.36,North,Chandigarh,Net Banking,Completed
+ORD-10403,2024-01-07,C024,Sneha Singh,P303,Printer Paper,Stationery,2,539.57,0.2,863.31,770.0,93.31,South,Hyderabad,Credit Card,Completed
+ORD-10403,2024-01-07,C024,Sneha Singh,P102,Smartphone,Electronics,5,24867.81,0.05,118122.1,93750.0,24372.1,South,Hyderabad,Credit Card,Completed
+ORD-10122,2024-01-08,C049,Vikram Sharma,P104,Smart Watch,Electronics,4,7692.56,0.0,30770.24,20800.0,9970.24,North,Jaipur,UPI,Completed
+ORD-10122,2024-01-08,C049,Vikram Sharma,P202,Study Desk,Furniture,4,12598.33,0.0,50393.32,29760.0,20633.32,North,Jaipur,UPI,Completed
+ORD-10289,2024-01-13,C049,Vikram Sharma,P302,Pen Set,Stationery,2,389.99,0.05,740.98,320.0,420.98,North,Jaipur,Debit Card,Completed
+ORD-10373,2024-01-13,C050,Vikram Reddy,P302,Pen Set,Stationery,5,410.4,0.1,1846.8,800.0,1046.8,East,Kolkata,Credit Card,Completed
+ORD-10293,2024-01-16,C006,Aarav Singh,P202,Study Desk,Furniture,4,11546.75,0.15,39258.95,29760.0,9498.95,East,Patna,Cash,Completed
+ORD-10355,2024-01-16,C032,Meera Reddy,P501,Mixer Grinder,Appliances,5,5115.49,0.05,24298.58,17680.0,6618.58,South,Hyderabad,Net Banking,Completed
+ORD-10293,2024-01-16,C006,Aarav Singh,P302,Pen Set,Stationery,1,407.87,0.15,346.69,160.0,186.69,East,Patna,Cash,Completed
+ORD-10355,2024-01-16,C032,Meera Reddy,P102,Smartphone,Electronics,1,24418.25,0.0,24418.25,18750.0,5668.25,South,Hyderabad,Net Banking,Completed
+ORD-10115,2024-01-20,C041,Arjun Iyer,P201,Office Chair,Furniture,4,7625.89,0.0,30503.56,18000.0,12503.56,West,Pune,Net Banking,Completed
+ORD-10115,2024-01-20,C041,Arjun Iyer,P503,Water Purifier,Appliances,2,13685.21,0.0,27370.42,19600.0,7770.42,West,Pune,Net Banking,Completed
+ORD-10267,2024-01-23,C054,Vikram Singh,P301,Notebook Pack,Stationery,3,248.16,0.1,670.03,337.5,332.53,West,Pune,UPI,Returned
+ORD-10118,2024-01-23,C033,Meera Patel,P202,Study Desk,Furniture,3,12523.12,0.15,31933.96,22320.0,9613.96,South,Chennai,Debit Card,Returned
+ORD-10241,2024-01-25,C021,Sneha Patel,P103,Headphones,Electronics,3,2980.3,0.1,8046.81,4950.0,3096.81,North,Jaipur,Credit Card,Completed
+ORD-10241,2024-01-25,C021,Sneha Patel,P202,Study Desk,Furniture,3,12317.71,0.1,33257.82,22320.0,10937.82,North,Jaipur,Credit Card,Completed
+ORD-10241,2024-01-25,C021,Sneha Patel,P502,Air Fryer,Appliances,4,6870.21,0.1,24732.76,18480.0,6252.76,North,Jaipur,Credit Card,Completed
+ORD-10294,2024-01-26,C018,Rohan Singh,P202,Study Desk,Furniture,1,11934.31,0.0,11934.31,7440.0,4494.31,West,Mumbai,Net Banking,Completed
+ORD-10147,2024-01-26,C003,Aarav Patel,P402,Backpack,Fashion,2,2091.2,0.1,3764.16,2200.0,1564.16,South,Hyderabad,Credit Card,Returned
+ORD-10292,2024-01-30,C049,Vikram Sharma,P302,Pen Set,Stationery,4,406.2,0.2,1299.84,640.0,659.84,North,Jaipur,Cash,Completed
+ORD-10292,2024-01-30,C049,Vikram Sharma,P104,Smart Watch,Electronics,4,7916.85,0.0,31667.4,20800.0,10867.4,North,Jaipur,Cash,Completed
+ORD-10086,2024-01-31,C010,Diya Das,P102,Smartphone,Electronics,3,25225.49,0.1,68108.82,56250.0,11858.82,West,Pune,UPI,Completed
+ORD-10285,2024-02-02,C013,Rohan Sharma,P401,Running Shoes,Fashion,1,4514.59,0.05,4288.86,2475.0,1813.86,West,Pune,Cash,Cancelled
+ORD-10285,2024-02-02,C013,Rohan Sharma,P402,Backpack,Fashion,5,2296.88,0.15,9761.74,5500.0,4261.74,West,Pune,Cash,Cancelled
+ORD-10080,2024-02-04,C058,Priya Das,P503,Water Purifier,Appliances,1,13391.74,0.05,12722.15,9800.0,2922.15,East,Bhubaneswar,Net Banking,Completed
+ORD-10045,2024-02-04,C012,Diya Singh,P101,Laptop,Electronics,5,53562.04,0.1,241029.18,198000.0,43029.18,North,Jaipur,UPI,Completed
+ORD-10368,2024-02-08,C008,Diya Reddy,P101,Laptop,Electronics,3,57403.58,0.0,172210.74,118800.0,53410.74,East,Patna,Net Banking,Completed
+ORD-10060,2024-02-12,C010,Diya Das,P104,Smart Watch,Electronics,5,7994.63,0.0,39973.15,26000.0,13973.15,West,Pune,Cash,Completed
+ORD-10165,2024-02-18,C036,Meera Singh,P201,Office Chair,Furniture,4,7741.66,0.05,29418.31,18000.0,11418.31,West,Mumbai,Debit Card,Completed
+ORD-10091,2024-02-18,C033,Meera Patel,P303,Printer Paper,Stationery,5,523.5,0.05,2486.62,1925.0,561.62,South,Chennai,Debit Card,Completed
+ORD-10165,2024-02-18,C036,Meera Singh,P502,Air Fryer,Appliances,1,7197.23,0.05,6837.37,4620.0,2217.37,West,Mumbai,Debit Card,Completed
+ORD-10030,2024-02-19,C025,Kabir Sharma,P502,Air Fryer,Appliances,5,7211.42,0.1,32451.39,23100.0,9351.39,East,Patna,Net Banking,Completed
+ORD-10030,2024-02-19,C025,Kabir Sharma,P403,Jacket,Fashion,4,3906.02,0.0,15624.08,7904.0,7720.08,East,Patna,Net Banking,Completed
+ORD-10138,2024-02-22,C032,Meera Reddy,P203,Bookshelf,Furniture,2,6233.02,0.15,10596.13,6960.0,3636.13,South,Hyderabad,Credit Card,Completed
+ORD-10027,2024-02-23,C012,Diya Singh,P302,Pen Set,Stationery,4,395.75,0.0,1583.0,640.0,943.0,North,Jaipur,UPI,Completed
+ORD-10046,2024-02-24,C049,Vikram Sharma,P501,Mixer Grinder,Appliances,5,5004.96,0.05,23773.56,17680.0,6093.56,North,Jaipur,Cash,Returned
+ORD-10046,2024-02-24,C049,Vikram Sharma,P403,Jacket,Fashion,5,3625.26,0.0,18126.3,9880.0,8246.3,North,Jaipur,Cash,Returned
+ORD-10256,2024-02-26,C043,Isha Sharma,P402,Backpack,Fashion,3,2228.37,0.05,6350.85,3300.0,3050.85,East,Patna,Debit Card,Completed
+ORD-10256,2024-02-26,C043,Isha Sharma,P101,Laptop,Electronics,1,56228.87,0.15,47794.54,39600.0,8194.54,East,Patna,Debit Card,Completed
+ORD-10256,2024-02-26,C043,Isha Sharma,P203,Bookshelf,Furniture,3,5775.94,0.1,15595.04,10440.0,5155.04,East,Patna,Debit Card,Completed
+ORD-10136,2024-02-26,C021,Sneha Patel,P201,Office Chair,Furniture,4,7285.57,0.0,29142.28,18000.0,11142.28,North,Jaipur,Credit Card,Completed
+ORD-10254,2024-02-27,C023,Sneha Iyer,P202,Study Desk,Furniture,1,11714.28,0.05,11128.57,7440.0,3688.57,North,Jaipur,Debit Card,Completed
+ORD-10215,2024-03-03,C011,Diya Iyer,P101,Laptop,Electronics,1,53104.68,0.05,50449.45,39600.0,10849.45,East,Bhubaneswar,UPI,Completed
+ORD-10135,2024-03-04,C019,Sneha Sharma,P403,Jacket,Fashion,1,3790.91,0.15,3222.27,1976.0,1246.27,West,Ahmedabad,Credit Card,Completed
+ORD-10135,2024-03-04,C019,Sneha Sharma,P101,Laptop,Electronics,4,57146.45,0.05,217156.51,158400.0,58756.51,West,Ahmedabad,Credit Card,Completed
+ORD-10252,2024-03-05,C054,Vikram Singh,P101,Laptop,Electronics,3,52767.12,0.15,134556.16,118800.0,15756.16,West,Pune,Debit Card,Completed
+ORD-10266,2024-03-06,C053,Vikram Iyer,P103,Headphones,Electronics,4,3100.66,0.0,12402.64,6600.0,5802.64,West,Ahmedabad,Credit Card,Completed
+ORD-10266,2024-03-06,C053,Vikram Iyer,P503,Water Purifier,Appliances,1,13392.96,0.15,11384.02,9800.0,1584.02,West,Ahmedabad,Credit Card,Completed
+ORD-10198,2024-03-08,C013,Rohan Sharma,P503,Water Purifier,Appliances,3,14112.34,0.1,38103.32,29400.0,8703.32,West,Pune,UPI,Completed
+ORD-10400,2024-03-13,C010,Diya Das,P301,Notebook Pack,Stationery,1,252.41,0.0,252.41,112.5,139.91,West,Pune,Debit Card,Completed
+ORD-10367,2024-03-13,C049,Vikram Sharma,P103,Headphones,Electronics,4,3145.38,0.1,11323.37,6600.0,4723.37,North,Jaipur,Cash,Cancelled
+ORD-10262,2024-03-15,C036,Meera Singh,P203,Bookshelf,Furniture,1,5804.72,0.1,5224.25,3480.0,1744.25,West,Mumbai,Credit Card,Completed
+ORD-10004,2024-03-26,C049,Vikram Sharma,P402,Backpack,Fashion,5,2123.51,0.1,9555.8,5500.0,4055.8,North,Jaipur,Cash,Completed
+ORD-10127,2024-04-01,C020,Sneha Reddy,P302,Pen Set,Stationery,1,380.02,0.05,361.02,160.0,201.02,South,Bengaluru,UPI,Completed
+ORD-10230,2024-04-04,C006,Aarav Singh,P503,Water Purifier,Appliances,4,14369.38,0.0,57477.52,39200.0,18277.52,East,Patna,Cash,Cancelled
+ORD-10139,2024-04-04,C046,Isha Das,P203,Bookshelf,Furniture,1,6211.43,0.1,5590.29,3480.0,2110.29,South,Hyderabad,UPI,Completed
+ORD-10105,2024-04-05,C057,Priya Patel,P201,Office Chair,Furniture,4,7462.39,0.0,29849.56,18000.0,11849.56,East,Bhubaneswar,Credit Card,Completed
+ORD-10378,2024-04-05,C030,Kabir Singh,P201,Office Chair,Furniture,1,7647.09,0.0,7647.09,4500.0,3147.09,East,Patna,Net Banking,Completed
+ORD-10389,2024-04-07,C042,Arjun Singh,P303,Printer Paper,Stationery,3,524.63,0.0,1573.89,1155.0,418.89,North,Jaipur,Debit Card,Completed
+ORD-10389,2024-04-07,C042,Arjun Singh,P103,Headphones,Electronics,4,2967.81,0.0,11871.24,6600.0,5271.24,North,Jaipur,Debit Card,Completed
+ORD-10250,2024-04-08,C044,Isha Reddy,P301,Notebook Pack,Stationery,3,261.19,0.0,783.57,337.5,446.07,North,Delhi,Net Banking,Completed
+ORD-10250,2024-04-08,C044,Isha Reddy,P104,Smart Watch,Electronics,5,7670.21,0.0,38351.05,26000.0,12351.05,North,Delhi,Net Banking,Completed
+ORD-10422,2024-04-10,C046,Isha Das,P301,Notebook Pack,Stationery,3,239.05,0.1,645.44,337.5,307.94,South,Hyderabad,Net Banking,Completed
+ORD-10410,2024-04-13,C046,Isha Das,P203,Bookshelf,Furniture,4,5792.12,0.1,20851.63,13920.0,6931.63,South,Hyderabad,Debit Card,Completed
+ORD-10043,2024-04-14,C024,Sneha Singh,P403,Jacket,Fashion,5,3650.44,0.2,14601.76,9880.0,4721.76,South,Hyderabad,Net Banking,Returned
+ORD-10347,2024-04-14,C020,Sneha Reddy,P202,Study Desk,Furniture,5,12314.49,0.1,55415.21,37200.0,18215.21,South,Bengaluru,UPI,Completed
+ORD-10169,2024-04-14,C006,Aarav Singh,P203,Bookshelf,Furniture,2,6017.63,0.15,10229.97,6960.0,3269.97,East,Patna,Net Banking,Completed
+ORD-10375,2024-04-15,C008,Diya Reddy,P101,Laptop,Electronics,1,57497.6,0.0,57497.6,39600.0,17897.6,East,Patna,Debit Card,Completed
+ORD-10356,2024-04-17,C037,Arjun Sharma,P302,Pen Set,Stationery,5,398.14,0.05,1891.16,800.0,1091.16,South,Chennai,Credit Card,Completed
+ORD-10356,2024-04-17,C037,Arjun Sharma,P303,Printer Paper,Stationery,2,573.05,0.15,974.18,770.0,204.18,South,Chennai,Credit Card,Completed
+ORD-10319,2024-04-20,C031,Meera Sharma,P102,Smartphone,Electronics,2,25479.71,0.1,45863.48,37500.0,8363.48,West,Ahmedabad,Cash,Completed
+ORD-10273,2024-04-26,C024,Sneha Singh,P403,Jacket,Fashion,5,3916.19,0.0,19580.95,9880.0,9700.95,South,Hyderabad,Debit Card,Completed
+ORD-10273,2024-04-26,C024,Sneha Singh,P401,Running Shoes,Fashion,3,4408.84,0.0,13226.52,7425.0,5801.52,South,Hyderabad,Debit Card,Completed
+ORD-10108,2024-04-28,C011,Diya Iyer,P202,Study Desk,Furniture,2,12500.22,0.0,25000.44,14880.0,10120.44,East,Bhubaneswar,Net Banking,Completed
+ORD-10108,2024-04-28,C011,Diya Iyer,P502,Air Fryer,Appliances,1,7075.69,0.05,6721.91,4620.0,2101.91,East,Bhubaneswar,Net Banking,Completed
+ORD-10108,2024-04-28,C011,Diya Iyer,P103,Headphones,Electronics,2,2925.96,0.0,5851.92,3300.0,2551.92,East,Bhubaneswar,Net Banking,Completed
+ORD-10343,2024-04-30,C016,Rohan Das,P401,Running Shoes,Fashion,1,4400.2,0.0,4400.2,2475.0,1925.2,South,Chennai,Net Banking,Completed
+ORD-10343,2024-04-30,C016,Rohan Das,P103,Headphones,Electronics,4,3064.84,0.15,10420.46,6600.0,3820.46,South,Chennai,Net Banking,Completed
+ORD-10051,2024-05-05,C057,Priya Patel,P403,Jacket,Fashion,4,3851.16,0.05,14634.41,7904.0,6730.41,East,Bhubaneswar,Credit Card,Completed
+ORD-10392,2024-05-06,C020,Sneha Reddy,P301,Notebook Pack,Stationery,5,241.58,0.05,1147.51,562.5,585.01,South,Bengaluru,Credit Card,Returned
+ORD-10035,2024-05-08,C058,Priya Das,P301,Notebook Pack,Stationery,4,257.38,0.15,875.09,450.0,425.09,East,Bhubaneswar,Net Banking,Completed
+ORD-10313,2024-05-08,C010,Diya Das,P402,Backpack,Fashion,2,2212.11,0.0,4424.22,2200.0,2224.22,West,Pune,Credit Card,Returned
+ORD-10374,2024-05-10,C048,Isha Singh,P201,Office Chair,Furniture,4,7487.63,0.05,28452.99,18000.0,10452.99,West,Mumbai,Net Banking,Completed
+ORD-10311,2024-05-10,C002,Aarav Reddy,P302,Pen Set,Stationery,5,380.49,0.05,1807.33,800.0,1007.33,East,Bhubaneswar,Net Banking,Completed
+ORD-10032,2024-05-11,C024,Sneha Singh,P301,Notebook Pack,Stationery,2,246.66,0.0,493.32,225.0,268.32,South,Hyderabad,Debit Card,Completed
+ORD-10026,2024-05-14,C055,Priya Sharma,P303,Printer Paper,Stationery,1,528.85,0.0,528.85,385.0,143.85,South,Hyderabad,Net Banking,Completed
+ORD-10009,2024-05-15,C003,Aarav Patel,P102,Smartphone,Electronics,2,25202.65,0.0,50405.3,37500.0,12905.3,South,Hyderabad,Cash,Completed
+ORD-10297,2024-05-15,C028,Kabir Das,P303,Printer Paper,Stationery,1,571.27,0.1,514.14,385.0,129.14,South,Chennai,Debit Card,Completed
+ORD-10094,2024-05-19,C054,Vikram Singh,P503,Water Purifier,Appliances,5,14577.62,0.0,72888.1,49000.0,23888.1,West,Pune,Credit Card,Completed
+ORD-10123,2024-05-23,C002,Aarav Reddy,P401,Running Shoes,Fashion,1,4630.83,0.0,4630.83,2475.0,2155.83,East,Bhubaneswar,Debit Card,Completed
+ORD-10123,2024-05-23,C002,Aarav Reddy,P502,Air Fryer,Appliances,3,7114.42,0.0,21343.26,13860.0,7483.26,East,Bhubaneswar,Debit Card,Completed
+ORD-10123,2024-05-23,C002,Aarav Reddy,P201,Office Chair,Furniture,5,7749.4,0.0,38747.0,22500.0,16247.0,East,Bhubaneswar,Debit Card,Completed
+ORD-10107,2024-05-30,C032,Meera Reddy,P502,Air Fryer,Appliances,2,7020.82,0.05,13339.56,9240.0,4099.56,South,Hyderabad,UPI,Returned
+ORD-10107,2024-05-30,C032,Meera Reddy,P202,Study Desk,Furniture,3,11921.48,0.0,35764.44,22320.0,13444.44,South,Hyderabad,UPI,Returned
+ORD-10152,2024-06-01,C032,Meera Reddy,P401,Running Shoes,Fashion,1,4482.78,0.05,4258.64,2475.0,1783.64,South,Hyderabad,Cash,Completed
+ORD-10295,2024-06-03,C013,Rohan Sharma,P502,Air Fryer,Appliances,4,6712.11,0.05,25506.02,18480.0,7026.02,West,Pune,Debit Card,Completed
+ORD-10295,2024-06-03,C013,Rohan Sharma,P303,Printer Paper,Stationery,4,529.34,0.0,2117.36,1540.0,577.36,West,Pune,Debit Card,Completed
+ORD-10247,2024-06-07,C051,Vikram Patel,P501,Mixer Grinder,Appliances,1,4999.9,0.05,4749.9,3536.0,1213.9,West,Mumbai,Credit Card,Completed
+ORD-10235,2024-06-17,C031,Meera Sharma,P203,Bookshelf,Furniture,2,6130.05,0.05,11647.09,6960.0,4687.09,West,Ahmedabad,Cash,Completed
+ORD-10079,2024-06-20,C049,Vikram Sharma,P302,Pen Set,Stationery,2,400.51,0.05,760.97,320.0,440.97,North,Jaipur,UPI,Completed
+ORD-10365,2024-06-21,C029,Kabir Iyer,P403,Jacket,Fashion,5,3728.6,0.2,14914.4,9880.0,5034.4,East,Kolkata,Credit Card,Completed
+ORD-10401,2024-06-23,C003,Aarav Patel,P202,Study Desk,Furniture,4,12307.86,0.0,49231.44,29760.0,19471.44,South,Hyderabad,UPI,Completed
+ORD-10163,2024-06-23,C044,Isha Reddy,P102,Smartphone,Electronics,1,24841.67,0.2,19873.34,18750.0,1123.34,North,Delhi,Net Banking,Completed
+ORD-10401,2024-06-23,C003,Aarav Patel,P103,Headphones,Electronics,5,3057.56,0.05,14523.41,8250.0,6273.41,South,Hyderabad,UPI,Completed
+ORD-10183,2024-06-29,C034,Meera Das,P401,Running Shoes,Fashion,4,4690.51,0.0,18762.04,9900.0,8862.04,West,Pune,Debit Card,Completed
+ORD-10183,2024-06-29,C034,Meera Das,P301,Notebook Pack,Stationery,4,262.07,0.05,995.87,450.0,545.87,West,Pune,Debit Card,Completed
+ORD-10100,2024-07-05,C046,Isha Das,P103,Headphones,Electronics,3,2863.55,0.05,8161.12,4950.0,3211.12,South,Hyderabad,Net Banking,Completed
+ORD-10196,2024-07-05,C029,Kabir Iyer,P502,Air Fryer,Appliances,5,6748.72,0.2,26994.88,23100.0,3894.88,East,Kolkata,UPI,Completed
+ORD-10217,2024-07-06,C049,Vikram Sharma,P503,Water Purifier,Appliances,5,13991.69,0.0,69958.45,49000.0,20958.45,North,Jaipur,Cash,Completed
+ORD-10137,2024-07-10,C007,Diya Sharma,P401,Running Shoes,Fashion,5,4419.18,0.0,22095.9,12375.0,9720.9,East,Patna,Debit Card,Completed
+ORD-10082,2024-07-10,C024,Sneha Singh,P201,Office Chair,Furniture,1,7209.05,0.15,6127.69,4500.0,1627.69,South,Hyderabad,Net Banking,Completed
+ORD-10346,2024-07-12,C034,Meera Das,P401,Running Shoes,Fashion,2,4623.49,0.05,8784.63,4950.0,3834.63,West,Pune,Net Banking,Completed
+ORD-10346,2024-07-12,C034,Meera Das,P502,Air Fryer,Appliances,3,7171.97,0.0,21515.91,13860.0,7655.91,West,Pune,Net Banking,Completed
+ORD-10187,2024-07-13,C024,Sneha Singh,P104,Smart Watch,Electronics,1,8207.97,0.0,8207.97,5200.0,3007.97,South,Hyderabad,Net Banking,Returned
+ORD-10187,2024-07-13,C024,Sneha Singh,P102,Smartphone,Electronics,1,25918.56,0.0,25918.56,18750.0,7168.56,South,Hyderabad,Net Banking,Returned
+ORD-10153,2024-07-16,C003,Aarav Patel,P103,Headphones,Electronics,1,3134.2,0.05,2977.49,1650.0,1327.49,South,Hyderabad,Debit Card,Completed
+ORD-10160,2024-07-20,C010,Diya Das,P301,Notebook Pack,Stationery,1,251.71,0.15,213.95,112.5,101.45,West,Pune,Credit Card,Cancelled
+ORD-10160,2024-07-20,C010,Diya Das,P101,Laptop,Electronics,2,55692.94,0.0,111385.88,79200.0,32185.88,West,Pune,Credit Card,Cancelled
+ORD-10160,2024-07-20,C010,Diya Das,P104,Smart Watch,Electronics,2,7650.66,0.0,15301.32,10400.0,4901.32,West,Pune,Credit Card,Cancelled
+ORD-10332,2024-07-23,C033,Meera Patel,P101,Laptop,Electronics,4,53056.01,0.2,169779.23,158400.0,11379.23,South,Chennai,Debit Card,Cancelled
+ORD-10340,2024-07-23,C015,Rohan Patel,P501,Mixer Grinder,Appliances,4,5108.69,0.1,18391.28,14144.0,4247.28,East,Bhubaneswar,UPI,Completed
+ORD-10387,2024-07-24,C005,Aarav Iyer,P102,Smartphone,Electronics,2,24666.72,0.0,49333.44,37500.0,11833.44,North,Delhi,Net Banking,Completed
+ORD-10220,2024-07-24,C037,Arjun Sharma,P301,Notebook Pack,Stationery,1,260.64,0.0,260.64,112.5,148.14,South,Chennai,Debit Card,Completed
+ORD-10186,2024-07-25,C025,Kabir Sharma,P102,Smartphone,Electronics,1,25348.13,0.1,22813.32,18750.0,4063.32,East,Patna,Net Banking,Completed
+ORD-10420,2024-07-26,C022,Sneha Das,P101,Laptop,Electronics,5,55564.06,0.1,250038.27,198000.0,52038.27,East,Bhubaneswar,Cash,Completed
+ORD-10053,2024-07-26,C006,Aarav Singh,P401,Running Shoes,Fashion,2,4469.14,0.05,8491.37,4950.0,3541.37,East,Patna,Debit Card,Completed
+ORD-10413,2024-07-26,C054,Vikram Singh,P202,Study Desk,Furniture,5,11537.33,0.15,49033.65,37200.0,11833.65,West,Pune,UPI,Completed
+ORD-10053,2024-07-26,C006,Aarav Singh,P302,Pen Set,Stationery,4,392.65,0.1,1413.54,640.0,773.54,East,Patna,Debit Card,Completed
+ORD-10287,2024-07-27,C055,Priya Sharma,P203,Bookshelf,Furniture,3,5920.86,0.05,16874.45,10440.0,6434.45,South,Hyderabad,Debit Card,Completed
+ORD-10412,2024-07-28,C010,Diya Das,P303,Printer Paper,Stationery,2,552.43,0.15,939.13,770.0,169.13,West,Pune,Cash,Completed
+ORD-10092,2024-07-31,C051,Vikram Patel,P501,Mixer Grinder,Appliances,1,5146.01,0.1,4631.41,3536.0,1095.41,West,Mumbai,Net Banking,Completed
+ORD-10024,2024-08-01,C021,Sneha Patel,P303,Printer Paper,Stationery,3,543.08,0.05,1547.78,1155.0,392.78,North,Jaipur,Debit Card,Completed
+ORD-10024,2024-08-01,C021,Sneha Patel,P402,Backpack,Fashion,1,2280.85,0.05,2166.81,1100.0,1066.81,North,Jaipur,Debit Card,Completed
+ORD-10275,2024-08-05,C033,Meera Patel,P402,Backpack,Fashion,4,2111.33,0.15,7178.52,4400.0,2778.52,South,Chennai,Net Banking,Completed
+ORD-10275,2024-08-05,C033,Meera Patel,P301,Notebook Pack,Stationery,1,253.29,0.1,227.96,112.5,115.46,South,Chennai,Net Banking,Completed
+ORD-10275,2024-08-05,C033,Meera Patel,P102,Smartphone,Electronics,4,25564.25,0.0,102257.0,75000.0,27257.0,South,Chennai,Net Banking,Completed
+ORD-10172,2024-08-08,C049,Vikram Sharma,P202,Study Desk,Furniture,2,11689.11,0.1,21040.4,14880.0,6160.4,North,Jaipur,Credit Card,Completed
+ORD-10061,2024-08-11,C036,Meera Singh,P501,Mixer Grinder,Appliances,3,5336.71,0.0,16010.13,10608.0,5402.13,West,Mumbai,Net Banking,Completed
+ORD-10326,2024-08-12,C048,Isha Singh,P104,Smart Watch,Electronics,3,8214.01,0.0,24642.03,15600.0,9042.03,West,Mumbai,Cash,Completed
+ORD-10342,2024-08-14,C041,Arjun Iyer,P102,Smartphone,Electronics,2,24922.83,0.1,44861.09,37500.0,7361.09,West,Pune,Net Banking,Completed
+ORD-10342,2024-08-14,C041,Arjun Iyer,P403,Jacket,Fashion,5,3828.06,0.0,19140.3,9880.0,9260.3,West,Pune,Net Banking,Completed
+ORD-10342,2024-08-14,C041,Arjun Iyer,P402,Backpack,Fashion,2,2209.45,0.0,4418.9,2200.0,2218.9,West,Pune,Net Banking,Completed
+ORD-10025,2024-08-14,C040,Arjun Das,P503,Water Purifier,Appliances,5,14132.21,0.0,70661.05,49000.0,21661.05,East,Patna,Credit Card,Completed
+ORD-10025,2024-08-14,C040,Arjun Das,P104,Smart Watch,Electronics,1,8259.73,0.0,8259.73,5200.0,3059.73,East,Patna,Credit Card,Completed
+ORD-10036,2024-08-19,C044,Isha Reddy,P103,Headphones,Electronics,1,3019.49,0.05,2868.52,1650.0,1218.52,North,Delhi,Debit Card,Completed
+ORD-10103,2024-08-19,C038,Arjun Reddy,P103,Headphones,Electronics,3,2938.81,0.0,8816.43,4950.0,3866.43,East,Bhubaneswar,Debit Card,Returned
+ORD-10014,2024-08-21,C060,Priya Singh,P201,Office Chair,Furniture,3,7869.28,0.15,20066.66,13500.0,6566.66,North,Delhi,Net Banking,Completed
+ORD-10194,2024-08-23,C032,Meera Reddy,P104,Smart Watch,Electronics,4,7621.75,0.2,24389.6,20800.0,3589.6,South,Hyderabad,Net Banking,Completed
+ORD-10358,2024-08-23,C010,Diya Das,P101,Laptop,Electronics,5,56434.61,0.05,268064.4,198000.0,70064.4,West,Pune,UPI,Cancelled
+ORD-10121,2024-08-23,C015,Rohan Patel,P303,Printer Paper,Stationery,4,569.83,0.0,2279.32,1540.0,739.32,East,Bhubaneswar,Debit Card,Completed
+ORD-10194,2024-08-23,C032,Meera Reddy,P201,Office Chair,Furniture,3,7709.45,0.0,23128.35,13500.0,9628.35,South,Hyderabad,Net Banking,Completed
+ORD-10134,2024-08-25,C018,Rohan Singh,P202,Study Desk,Furniture,1,12076.91,0.1,10869.22,7440.0,3429.22,West,Mumbai,Debit Card,Completed
+ORD-10084,2024-08-25,C026,Kabir Reddy,P202,Study Desk,Furniture,5,11673.9,0.0,58369.5,37200.0,21169.5,West,Mumbai,Credit Card,Completed
+ORD-10134,2024-08-25,C018,Rohan Singh,P302,Pen Set,Stationery,2,390.83,0.05,742.58,320.0,422.58,West,Mumbai,Debit Card,Completed
+ORD-10395,2024-09-01,C033,Meera Patel,P102,Smartphone,Electronics,5,25836.06,0.05,122721.29,93750.0,28971.29,South,Chennai,Net Banking,Completed
+ORD-10395,2024-09-01,C033,Meera Patel,P303,Printer Paper,Stationery,5,560.56,0.05,2662.66,1925.0,737.66,South,Chennai,Net Banking,Completed
+ORD-10395,2024-09-01,C033,Meera Patel,P101,Laptop,Electronics,5,52661.3,0.0,263306.5,198000.0,65306.5,South,Chennai,Net Banking,Completed
+ORD-10314,2024-09-04,C036,Meera Singh,P201,Office Chair,Furniture,4,7556.47,0.0,30225.88,18000.0,12225.88,West,Mumbai,Debit Card,Completed
+ORD-10279,2024-09-05,C033,Meera Patel,P302,Pen Set,Stationery,2,403.69,0.0,807.38,320.0,487.38,South,Chennai,Net Banking,Returned
+ORD-10361,2024-09-05,C040,Arjun Das,P403,Jacket,Fashion,3,3682.36,0.0,11047.08,5928.0,5119.08,East,Patna,UPI,Completed
+ORD-10348,2024-09-10,C053,Vikram Iyer,P303,Printer Paper,Stationery,2,535.41,0.0,1070.82,770.0,300.82,West,Ahmedabad,Cash,Cancelled
+ORD-10240,2024-09-10,C015,Rohan Patel,P104,Smart Watch,Electronics,5,7862.34,0.0,39311.7,26000.0,13311.7,East,Bhubaneswar,Credit Card,Completed
+ORD-10151,2024-09-14,C008,Diya Reddy,P201,Office Chair,Furniture,5,7472.76,0.1,33627.42,22500.0,11127.42,East,Patna,Cash,Returned
+ORD-10116,2024-09-14,C017,Rohan Iyer,P503,Water Purifier,Appliances,3,14281.95,0.2,34276.68,29400.0,4876.68,North,Chandigarh,Cash,Returned
+ORD-10370,2024-09-18,C018,Rohan Singh,P301,Notebook Pack,Stationery,4,253.7,0.0,1014.8,450.0,564.8,West,Mumbai,UPI,Completed
+ORD-10185,2024-09-19,C013,Rohan Sharma,P402,Backpack,Fashion,2,2297.64,0.05,4365.52,2200.0,2165.52,West,Pune,UPI,Returned
+ORD-10185,2024-09-19,C013,Rohan Sharma,P401,Running Shoes,Fashion,4,4389.63,0.0,17558.52,9900.0,7658.52,West,Pune,UPI,Returned
+ORD-10363,2024-10-01,C036,Meera Singh,P201,Office Chair,Furniture,5,7604.62,0.1,34220.79,22500.0,11720.79,West,Mumbai,UPI,Cancelled
+ORD-10065,2024-10-03,C009,Diya Patel,P103,Headphones,Electronics,4,3040.13,0.2,9728.42,6600.0,3128.42,East,Kolkata,Debit Card,Completed
+ORD-10260,2024-10-03,C037,Arjun Sharma,P101,Laptop,Electronics,2,54844.02,0.05,104203.64,79200.0,25003.64,South,Chennai,Credit Card,Completed
+ORD-10260,2024-10-03,C037,Arjun Sharma,P303,Printer Paper,Stationery,1,562.62,0.15,478.23,385.0,93.23,South,Chennai,Credit Card,Completed
+ORD-10171,2024-10-04,C023,Sneha Iyer,P103,Headphones,Electronics,1,2984.47,0.1,2686.02,1650.0,1036.02,North,Jaipur,UPI,Completed
+ORD-10171,2024-10-04,C023,Sneha Iyer,P102,Smartphone,Electronics,3,25705.53,0.1,69404.93,56250.0,13154.93,North,Jaipur,UPI,Completed
+ORD-10386,2024-10-05,C045,Isha Patel,P101,Laptop,Electronics,3,56907.81,0.05,162187.26,118800.0,43387.26,West,Ahmedabad,Credit Card,Completed
+ORD-10386,2024-10-05,C045,Isha Patel,P103,Headphones,Electronics,4,3104.63,0.05,11797.59,6600.0,5197.59,West,Ahmedabad,Credit Card,Completed
+ORD-10173,2024-10-07,C024,Sneha Singh,P201,Office Chair,Furniture,4,7401.95,0.0,29607.8,18000.0,11607.8,South,Hyderabad,UPI,Completed
+ORD-10384,2024-10-10,C027,Kabir Patel,P202,Study Desk,Furniture,1,11430.6,0.05,10859.07,7440.0,3419.07,South,Bengaluru,Credit Card,Cancelled
+ORD-10384,2024-10-10,C027,Kabir Patel,P101,Laptop,Electronics,2,57383.64,0.15,97552.19,79200.0,18352.19,South,Bengaluru,Credit Card,Cancelled
+ORD-10126,2024-10-11,C015,Rohan Patel,P104,Smart Watch,Electronics,5,7715.13,0.15,32789.3,26000.0,6789.3,East,Bhubaneswar,Cash,Completed
+ORD-10212,2024-10-11,C055,Priya Sharma,P302,Pen Set,Stationery,3,396.33,0.1,1070.09,480.0,590.09,South,Hyderabad,Cash,Completed
+ORD-10077,2024-10-12,C040,Arjun Das,P103,Headphones,Electronics,1,3087.59,0.1,2778.83,1650.0,1128.83,East,Patna,UPI,Returned
+ORD-10119,2024-10-12,C052,Vikram Das,P501,Mixer Grinder,Appliances,2,5066.99,0.15,8613.88,7072.0,1541.88,West,Mumbai,Debit Card,Completed
+ORD-10148,2024-10-17,C028,Kabir Das,P502,Air Fryer,Appliances,1,6762.41,0.1,6086.17,4620.0,1466.17,South,Chennai,Net Banking,Completed
+ORD-10201,2024-10-17,C010,Diya Das,P401,Running Shoes,Fashion,5,4413.45,0.0,22067.25,12375.0,9692.25,West,Pune,Net Banking,Returned
+ORD-10213,2024-10-19,C039,Arjun Patel,P202,Study Desk,Furniture,3,11935.54,0.0,35806.62,22320.0,13486.62,South,Chennai,Debit Card,Completed
+ORD-10192,2024-10-21,C054,Vikram Singh,P503,Water Purifier,Appliances,3,14296.68,0.05,40745.54,29400.0,11345.54,West,Pune,Credit Card,Completed
+ORD-10192,2024-10-21,C054,Vikram Singh,P303,Printer Paper,Stationery,2,549.76,0.0,1099.52,770.0,329.52,West,Pune,Credit Card,Completed
+ORD-10099,2024-10-22,C008,Diya Reddy,P503,Water Purifier,Appliances,3,14533.45,0.0,43600.35,29400.0,14200.35,East,Patna,UPI,Completed
+ORD-10238,2024-10-23,C043,Isha Sharma,P103,Headphones,Electronics,4,3033.93,0.0,12135.72,6600.0,5535.72,East,Patna,Debit Card,Completed
+ORD-10178,2024-10-25,C060,Priya Singh,P104,Smart Watch,Electronics,1,7646.36,0.15,6499.41,5200.0,1299.41,North,Delhi,Debit Card,Completed
+ORD-10089,2024-10-26,C024,Sneha Singh,P403,Jacket,Fashion,1,3657.89,0.0,3657.89,1976.0,1681.89,South,Hyderabad,UPI,Completed
+ORD-10391,2024-10-26,C041,Arjun Iyer,P303,Printer Paper,Stationery,4,560.67,0.05,2130.55,1540.0,590.55,West,Pune,Credit Card,Completed
+ORD-10089,2024-10-26,C024,Sneha Singh,P402,Backpack,Fashion,4,2159.77,0.15,7343.22,4400.0,2943.22,South,Hyderabad,UPI,Completed
+ORD-10193,2024-10-27,C050,Vikram Reddy,P203,Bookshelf,Furniture,5,5730.53,0.1,25787.38,17400.0,8387.38,East,Kolkata,Net Banking,Completed
+ORD-10321,2024-10-30,C033,Meera Patel,P303,Printer Paper,Stationery,4,562.71,0.0,2250.84,1540.0,710.84,South,Chennai,Cash,Completed
+ORD-10321,2024-10-30,C033,Meera Patel,P301,Notebook Pack,Stationery,3,240.48,0.0,721.44,337.5,383.94,South,Chennai,Cash,Completed
+ORD-10191,2024-10-30,C044,Isha Reddy,P102,Smartphone,Electronics,4,24460.13,0.1,88056.47,75000.0,13056.47,North,Delhi,Credit Card,Completed
+ORD-10372,2024-10-30,C011,Diya Iyer,P401,Running Shoes,Fashion,1,4611.56,0.0,4611.56,2475.0,2136.56,East,Bhubaneswar,Cash,Completed
+ORD-10321,2024-10-30,C033,Meera Patel,P101,Laptop,Electronics,2,53161.64,0.0,106323.28,79200.0,27123.28,South,Chennai,Cash,Completed
+ORD-10246,2024-10-30,C037,Arjun Sharma,P201,Office Chair,Furniture,3,7231.58,0.05,20610.0,13500.0,7110.0,South,Chennai,Debit Card,Completed
+ORD-10246,2024-10-30,C037,Arjun Sharma,P502,Air Fryer,Appliances,5,7199.31,0.2,28797.24,23100.0,5697.24,South,Chennai,Debit Card,Completed
+ORD-10191,2024-10-30,C044,Isha Reddy,P302,Pen Set,Stationery,5,395.31,0.2,1581.24,800.0,781.24,North,Delhi,Credit Card,Completed
+ORD-10191,2024-10-30,C044,Isha Reddy,P104,Smart Watch,Electronics,3,7841.06,0.1,21170.86,15600.0,5570.86,North,Delhi,Credit Card,Completed
+ORD-10251,2024-11-01,C056,Priya Reddy,P301,Notebook Pack,Stationery,3,243.83,0.1,658.34,337.5,320.84,South,Hyderabad,Cash,Completed
+ORD-10376,2024-11-01,C044,Isha Reddy,P402,Backpack,Fashion,5,2155.98,0.0,10779.9,5500.0,5279.9,North,Delhi,Credit Card,Returned
+ORD-10236,2024-11-04,C007,Diya Sharma,P101,Laptop,Electronics,5,54134.58,0.0,270672.9,198000.0,72672.9,East,Patna,Net Banking,Completed
+ORD-10054,2024-11-04,C033,Meera Patel,P103,Headphones,Electronics,3,2944.34,0.1,7949.72,4950.0,2999.72,South,Chennai,Net Banking,Completed
+ORD-10054,2024-11-04,C033,Meera Patel,P301,Notebook Pack,Stationery,5,250.51,0.1,1127.3,562.5,564.8,South,Chennai,Net Banking,Completed
+ORD-10039,2024-11-06,C054,Vikram Singh,P202,Study Desk,Furniture,1,11925.48,0.0,11925.48,7440.0,4485.48,West,Pune,Debit Card,Completed
+ORD-10062,2024-11-07,C041,Arjun Iyer,P302,Pen Set,Stationery,4,416.38,0.05,1582.24,640.0,942.24,West,Pune,Cash,Completed
+ORD-10421,2024-11-07,C022,Sneha Das,P301,Notebook Pack,Stationery,3,253.57,0.0,760.71,337.5,423.21,East,Bhubaneswar,UPI,Completed
+ORD-10421,2024-11-07,C022,Sneha Das,P303,Printer Paper,Stationery,2,571.18,0.1,1028.12,770.0,258.12,East,Bhubaneswar,UPI,Completed
+ORD-10062,2024-11-07,C041,Arjun Iyer,P202,Study Desk,Furniture,3,12422.42,0.05,35403.9,22320.0,13083.9,West,Pune,Cash,Completed
+ORD-10421,2024-11-07,C022,Sneha Das,P104,Smart Watch,Electronics,3,8268.41,0.1,22324.71,15600.0,6724.71,East,Bhubaneswar,UPI,Completed
+ORD-10167,2024-11-10,C036,Meera Singh,P101,Laptop,Electronics,4,54778.4,0.0,219113.6,158400.0,60713.6,West,Mumbai,Debit Card,Completed
+ORD-10290,2024-11-12,C003,Aarav Patel,P503,Water Purifier,Appliances,2,14060.63,0.05,26715.2,19600.0,7115.2,South,Hyderabad,Net Banking,Completed
+ORD-10016,2024-11-12,C054,Vikram Singh,P101,Laptop,Electronics,5,53575.34,0.0,267876.7,198000.0,69876.7,West,Pune,UPI,Completed
+ORD-10229,2024-11-14,C051,Vikram Patel,P401,Running Shoes,Fashion,3,4430.17,0.05,12625.98,7425.0,5200.98,West,Mumbai,Debit Card,Completed
+ORD-10033,2024-11-15,C023,Sneha Iyer,P401,Running Shoes,Fashion,4,4515.95,0.1,16257.42,9900.0,6357.42,North,Jaipur,UPI,Completed
+ORD-10033,2024-11-15,C023,Sneha Iyer,P303,Printer Paper,Stationery,2,558.39,0.1,1005.1,770.0,235.1,North,Jaipur,UPI,Completed
+ORD-10327,2024-11-15,C004,Aarav Das,P203,Bookshelf,Furniture,3,6263.73,0.1,16912.07,10440.0,6472.07,North,Jaipur,Credit Card,Completed
+ORD-10033,2024-11-15,C023,Sneha Iyer,P502,Air Fryer,Appliances,3,7093.04,0.0,21279.12,13860.0,7419.12,North,Jaipur,UPI,Completed
+ORD-10255,2024-11-20,C012,Diya Singh,P202,Study Desk,Furniture,3,12491.76,0.1,33727.75,22320.0,11407.75,North,Jaipur,Credit Card,Completed
+ORD-10255,2024-11-20,C012,Diya Singh,P101,Laptop,Electronics,2,57564.11,0.05,109371.81,79200.0,30171.81,North,Jaipur,Credit Card,Completed
+ORD-10145,2024-11-21,C052,Vikram Das,P301,Notebook Pack,Stationery,5,260.69,0.05,1238.28,562.5,675.78,West,Mumbai,Credit Card,Completed
+ORD-10145,2024-11-21,C052,Vikram Das,P201,Office Chair,Furniture,1,7164.43,0.15,6089.77,4500.0,1589.77,West,Mumbai,Credit Card,Completed
+ORD-10111,2024-11-23,C010,Diya Das,P301,Notebook Pack,Stationery,4,252.49,0.05,959.46,450.0,509.46,West,Pune,Net Banking,Completed
+ORD-10111,2024-11-23,C010,Diya Das,P401,Running Shoes,Fashion,4,4429.22,0.0,17716.88,9900.0,7816.88,West,Pune,Net Banking,Completed
+ORD-10146,2024-11-23,C041,Arjun Iyer,P502,Air Fryer,Appliances,4,7126.29,0.05,27079.9,18480.0,8599.9,West,Pune,UPI,Completed
+ORD-10097,2024-11-24,C023,Sneha Iyer,P202,Study Desk,Furniture,2,12122.13,0.15,20607.62,14880.0,5727.62,North,Jaipur,Cash,Completed
+ORD-10129,2024-11-24,C033,Meera Patel,P104,Smart Watch,Electronics,4,7775.35,0.0,31101.4,20800.0,10301.4,South,Chennai,Debit Card,Completed
+ORD-10129,2024-11-24,C033,Meera Patel,P402,Backpack,Fashion,3,2192.23,0.0,6576.69,3300.0,3276.69,South,Chennai,Debit Card,Completed
+ORD-10304,2024-11-25,C007,Diya Sharma,P203,Bookshelf,Furniture,3,6237.1,0.0,18711.3,10440.0,8271.3,East,Patna,Net Banking,Completed
+ORD-10072,2024-11-25,C052,Vikram Das,P201,Office Chair,Furniture,4,7381.45,0.1,26573.22,18000.0,8573.22,West,Mumbai,UPI,Returned
+ORD-10109,2024-11-27,C032,Meera Reddy,P501,Mixer Grinder,Appliances,2,5353.12,0.05,10170.93,7072.0,3098.93,South,Hyderabad,Debit Card,Completed
+ORD-10109,2024-11-27,C032,Meera Reddy,P102,Smartphone,Electronics,4,23875.27,0.0,95501.08,75000.0,20501.08,South,Hyderabad,Debit Card,Completed
+ORD-10109,2024-11-27,C032,Meera Reddy,P403,Jacket,Fashion,3,3668.09,0.15,9353.63,5928.0,3425.63,South,Hyderabad,Debit Card,Completed
+ORD-10179,2024-11-29,C004,Aarav Das,P402,Backpack,Fashion,1,2268.64,0.0,2268.64,1100.0,1168.64,North,Jaipur,Net Banking,Completed
+ORD-10104,2024-11-30,C045,Isha Patel,P403,Jacket,Fashion,4,3655.85,0.15,12429.89,7904.0,4525.89,West,Ahmedabad,UPI,Completed
+ORD-10002,2024-12-02,C002,Aarav Reddy,P501,Mixer Grinder,Appliances,5,5092.67,0.1,22917.01,17680.0,5237.01,East,Bhubaneswar,Net Banking,Completed
+ORD-10052,2024-12-02,C051,Vikram Patel,P502,Air Fryer,Appliances,1,6942.88,0.05,6595.74,4620.0,1975.74,West,Mumbai,Credit Card,Completed
+ORD-10114,2024-12-02,C026,Kabir Reddy,P301,Notebook Pack,Stationery,2,253.89,0.1,457.0,225.0,232.0,West,Mumbai,Debit Card,Completed
+ORD-10404,2024-12-03,C027,Kabir Patel,P302,Pen Set,Stationery,1,402.57,0.05,382.44,160.0,222.44,South,Bengaluru,Credit Card,Completed
+ORD-10404,2024-12-03,C027,Kabir Patel,P203,Bookshelf,Furniture,5,6123.14,0.1,27554.13,17400.0,10154.13,South,Bengaluru,Credit Card,Completed
+ORD-10329,2024-12-06,C032,Meera Reddy,P102,Smartphone,Electronics,2,23840.56,0.05,45297.06,37500.0,7797.06,South,Hyderabad,Net Banking,Completed
+ORD-10222,2024-12-07,C051,Vikram Patel,P302,Pen Set,Stationery,4,400.39,0.0,1601.56,640.0,961.56,West,Mumbai,Cash,Completed
+ORD-10222,2024-12-07,C051,Vikram Patel,P402,Backpack,Fashion,4,2276.78,0.05,8651.76,4400.0,4251.76,West,Mumbai,Cash,Completed
+ORD-10038,2024-12-08,C008,Diya Reddy,P403,Jacket,Fashion,4,3899.76,0.0,15599.04,7904.0,7695.04,East,Patna,Net Banking,Completed
+ORD-10382,2024-12-09,C003,Aarav Patel,P303,Printer Paper,Stationery,4,554.35,0.05,2106.53,1540.0,566.53,South,Hyderabad,UPI,Completed
+ORD-10334,2024-12-09,C059,Priya Iyer,P203,Bookshelf,Furniture,3,5927.48,0.05,16893.32,10440.0,6453.32,North,Delhi,UPI,Cancelled
+ORD-10393,2024-12-11,C052,Vikram Das,P101,Laptop,Electronics,2,53827.09,0.15,91506.05,79200.0,12306.05,West,Mumbai,Cash,Returned
+ORD-10124,2024-12-11,C031,Meera Sharma,P403,Jacket,Fashion,4,3986.98,0.2,12758.34,7904.0,4854.34,West,Ahmedabad,Debit Card,Completed
+ORD-10245,2024-12-12,C046,Isha Das,P301,Notebook Pack,Stationery,2,250.07,0.0,500.14,225.0,275.14,South,Hyderabad,Credit Card,Completed
+ORD-10155,2024-12-15,C053,Vikram Iyer,P301,Notebook Pack,Stationery,4,240.44,0.0,961.76,450.0,511.76,West,Ahmedabad,Credit Card,Completed
+ORD-10155,2024-12-15,C053,Vikram Iyer,P503,Water Purifier,Appliances,2,13722.47,0.15,23328.2,19600.0,3728.2,West,Ahmedabad,Credit Card,Completed
+ORD-10155,2024-12-15,C053,Vikram Iyer,P101,Laptop,Electronics,4,52498.13,0.15,178493.64,158400.0,20093.64,West,Ahmedabad,Credit Card,Completed
+ORD-10328,2024-12-16,C046,Isha Das,P402,Backpack,Fashion,4,2159.9,0.0,8639.6,4400.0,4239.6,South,Hyderabad,UPI,Completed
+ORD-10323,2024-12-17,C007,Diya Sharma,P303,Printer Paper,Stationery,1,575.07,0.2,460.06,385.0,75.06,East,Patna,Net Banking,Completed
+ORD-10261,2024-12-18,C046,Isha Das,P202,Study Desk,Furniture,2,12477.74,0.2,19964.38,14880.0,5084.38,South,Hyderabad,UPI,Completed
+ORD-10078,2024-12-19,C034,Meera Das,P301,Notebook Pack,Stationery,2,260.06,0.1,468.11,225.0,243.11,West,Pune,Net Banking,Cancelled
+ORD-10219,2024-12-20,C033,Meera Patel,P403,Jacket,Fashion,4,3649.06,0.05,13866.43,7904.0,5962.43,South,Chennai,Cash,Completed
+ORD-10012,2024-12-20,C017,Rohan Iyer,P101,Laptop,Electronics,3,53796.79,0.1,145251.33,118800.0,26451.33,North,Chandigarh,Credit Card,Completed
+ORD-10219,2024-12-20,C033,Meera Patel,P301,Notebook Pack,Stationery,4,243.64,0.0,974.56,450.0,524.56,South,Chennai,Cash,Completed
+ORD-10012,2024-12-20,C017,Rohan Iyer,P302,Pen Set,Stationery,2,384.34,0.1,691.81,320.0,371.81,North,Chandigarh,Credit Card,Completed
+ORD-10227,2024-12-21,C042,Arjun Singh,P203,Bookshelf,Furniture,1,6068.63,0.0,6068.63,3480.0,2588.63,North,Jaipur,Debit Card,Completed
+ORD-10216,2024-12-23,C051,Vikram Patel,P203,Bookshelf,Furniture,1,5807.16,0.15,4936.09,3480.0,1456.09,West,Mumbai,Cash,Completed
+ORD-10318,2024-12-23,C019,Sneha Sharma,P303,Printer Paper,Stationery,3,536.79,0.0,1610.37,1155.0,455.37,West,Ahmedabad,UPI,Completed
+ORD-10318,2024-12-23,C019,Sneha Sharma,P201,Office Chair,Furniture,5,7391.04,0.05,35107.44,22500.0,12607.44,West,Ahmedabad,UPI,Completed
+ORD-10318,2024-12-23,C019,Sneha Sharma,P103,Headphones,Electronics,2,2864.66,0.1,5156.39,3300.0,1856.39,West,Ahmedabad,UPI,Completed
+ORD-10216,2024-12-23,C051,Vikram Patel,P401,Running Shoes,Fashion,1,4522.27,0.0,4522.27,2475.0,2047.27,West,Mumbai,Cash,Completed
+ORD-10005,2024-12-24,C031,Meera Sharma,P203,Bookshelf,Furniture,4,5752.59,0.0,23010.36,13920.0,9090.36,West,Ahmedabad,UPI,Completed
+ORD-10159,2024-12-24,C006,Aarav Singh,P502,Air Fryer,Appliances,2,6794.07,0.2,10870.51,9240.0,1630.51,East,Patna,UPI,Completed
+ORD-10204,2024-12-24,C041,Arjun Iyer,P203,Bookshelf,Furniture,2,6145.74,0.0,12291.48,6960.0,5331.48,West,Pune,UPI,Completed
+ORD-10244,2024-12-25,C028,Kabir Das,P101,Laptop,Electronics,5,53736.88,0.15,228381.74,198000.0,30381.74,South,Chennai,Credit Card,Completed
+ORD-10007,2024-12-26,C059,Priya Iyer,P104,Smart Watch,Electronics,2,8285.29,0.1,14913.52,10400.0,4513.52,North,Delhi,Cash,Completed
+ORD-10007,2024-12-26,C059,Priya Iyer,P301,Notebook Pack,Stationery,3,248.3,0.05,707.66,337.5,370.16,North,Delhi,Cash,Completed
+ORD-10007,2024-12-26,C059,Priya Iyer,P102,Smartphone,Electronics,4,25198.05,0.0,100792.2,75000.0,25792.2,North,Delhi,Cash,Completed
+ORD-10158,2024-12-30,C059,Priya Iyer,P203,Bookshelf,Furniture,1,5746.46,0.1,5171.81,3480.0,1691.81,North,Delhi,Net Banking,Completed
+ORD-10330,2024-12-31,C056,Priya Reddy,P101,Laptop,Electronics,5,53760.14,0.05,255360.67,198000.0,57360.67,South,Hyderabad,UPI,Completed
+ORD-10286,2025-01-03,C041,Arjun Iyer,P402,Backpack,Fashion,2,2274.06,0.0,4548.12,2200.0,2348.12,West,Pune,Debit Card,Completed
+ORD-10270,2025-01-03,C026,Kabir Reddy,P501,Mixer Grinder,Appliances,2,5017.97,0.15,8530.55,7072.0,1458.55,West,Mumbai,Credit Card,Completed
+ORD-10037,2025-01-06,C041,Arjun Iyer,P301,Notebook Pack,Stationery,4,239.69,0.1,862.88,450.0,412.88,West,Pune,Debit Card,Completed
+ORD-10037,2025-01-06,C041,Arjun Iyer,P503,Water Purifier,Appliances,3,14603.73,0.0,43811.19,29400.0,14411.19,West,Pune,Debit Card,Completed
+ORD-10200,2025-01-07,C043,Isha Sharma,P103,Headphones,Electronics,3,2923.91,0.1,7894.56,4950.0,2944.56,East,Patna,UPI,Completed
+ORD-10098,2025-01-07,C025,Kabir Sharma,P104,Smart Watch,Electronics,4,7730.3,0.1,27829.08,20800.0,7029.08,East,Patna,UPI,Completed
+ORD-10095,2025-01-09,C052,Vikram Das,P402,Backpack,Fashion,3,2253.18,0.1,6083.59,3300.0,2783.59,West,Mumbai,Net Banking,Returned
+ORD-10218,2025-01-15,C047,Isha Iyer,P102,Smartphone,Electronics,2,25528.52,0.0,51057.04,37500.0,13557.04,West,Pune,Credit Card,Completed
+ORD-10379,2025-01-15,C005,Aarav Iyer,P202,Study Desk,Furniture,5,12541.85,0.0,62709.25,37200.0,25509.25,North,Delhi,Net Banking,Completed
+ORD-10232,2025-01-17,C010,Diya Das,P104,Smart Watch,Electronics,1,8356.33,0.0,8356.33,5200.0,3156.33,West,Pune,Net Banking,Completed
+ORD-10416,2025-01-20,C034,Meera Das,P502,Air Fryer,Appliances,3,7224.07,0.0,21672.21,13860.0,7812.21,West,Pune,Net Banking,Completed
+ORD-10416,2025-01-20,C034,Meera Das,P103,Headphones,Electronics,2,2983.72,0.0,5967.44,3300.0,2667.44,West,Pune,Net Banking,Completed
+ORD-10411,2025-01-21,C007,Diya Sharma,P101,Laptop,Electronics,1,56128.19,0.1,50515.37,39600.0,10915.37,East,Patna,Debit Card,Completed
+ORD-10164,2025-01-22,C031,Meera Sharma,P301,Notebook Pack,Stationery,4,243.2,0.05,924.16,450.0,474.16,West,Ahmedabad,Debit Card,Completed
+ORD-10383,2025-01-23,C001,Aarav Sharma,P501,Mixer Grinder,Appliances,3,4953.77,0.15,12632.11,10608.0,2024.11,North,Jaipur,Net Banking,Completed
+ORD-10021,2025-01-24,C031,Meera Sharma,P503,Water Purifier,Appliances,5,13334.8,0.05,63340.3,49000.0,14340.3,West,Ahmedabad,Cash,Cancelled
+ORD-10268,2025-01-24,C002,Aarav Reddy,P303,Printer Paper,Stationery,5,525.35,0.05,2495.41,1925.0,570.41,East,Bhubaneswar,Debit Card,Cancelled
+ORD-10011,2025-01-26,C047,Isha Iyer,P503,Water Purifier,Appliances,5,13764.2,0.05,65379.95,49000.0,16379.95,West,Pune,Debit Card,Completed
+ORD-10369,2025-01-27,C050,Vikram Reddy,P503,Water Purifier,Appliances,4,14509.7,0.0,58038.8,39200.0,18838.8,East,Kolkata,UPI,Completed
+ORD-10206,2025-01-27,C030,Kabir Singh,P301,Notebook Pack,Stationery,3,249.84,0.05,712.04,337.5,374.54,East,Patna,Net Banking,Completed
+ORD-10206,2025-01-27,C030,Kabir Singh,P102,Smartphone,Electronics,3,24953.98,0.15,63632.65,56250.0,7382.65,East,Patna,Net Banking,Completed
+ORD-10298,2025-01-28,C022,Sneha Das,P403,Jacket,Fashion,2,3937.14,0.1,7086.85,3952.0,3134.85,East,Bhubaneswar,Credit Card,Completed
+ORD-10055,2025-01-29,C003,Aarav Patel,P101,Laptop,Electronics,2,54087.72,0.0,108175.44,79200.0,28975.44,South,Hyderabad,UPI,Completed
+ORD-10237,2025-01-29,C034,Meera Das,P103,Headphones,Electronics,5,3131.07,0.05,14872.58,8250.0,6622.58,West,Pune,UPI,Completed
+ORD-10237,2025-01-29,C034,Meera Das,P202,Study Desk,Furniture,1,12256.3,0.2,9805.04,7440.0,2365.04,West,Pune,UPI,Completed
+ORD-10176,2025-01-29,C005,Aarav Iyer,P203,Bookshelf,Furniture,4,5765.19,0.0,23060.76,13920.0,9140.76,North,Delhi,Debit Card,Completed
+ORD-10055,2025-01-29,C003,Aarav Patel,P403,Jacket,Fashion,4,3892.22,0.0,15568.88,7904.0,7664.88,South,Hyderabad,UPI,Completed
+ORD-10390,2025-01-30,C007,Diya Sharma,P202,Study Desk,Furniture,3,12200.35,0.0,36601.05,22320.0,14281.05,East,Patna,Credit Card,Completed
+ORD-10263,2025-01-30,C018,Rohan Singh,P502,Air Fryer,Appliances,1,6706.19,0.0,6706.19,4620.0,2086.19,West,Mumbai,Cash,Completed
+ORD-10149,2025-01-31,C017,Rohan Iyer,P402,Backpack,Fashion,5,2283.19,0.0,11415.95,5500.0,5915.95,North,Chandigarh,Credit Card,Cancelled
+ORD-10149,2025-01-31,C017,Rohan Iyer,P301,Notebook Pack,Stationery,3,240.03,0.1,648.08,337.5,310.58,North,Chandigarh,Credit Card,Cancelled
+ORD-10149,2025-01-31,C017,Rohan Iyer,P501,Mixer Grinder,Appliances,3,5233.48,0.2,12560.35,10608.0,1952.35,North,Chandigarh,Credit Card,Cancelled
+ORD-10316,2025-01-31,C060,Priya Singh,P301,Notebook Pack,Stationery,5,254.96,0.1,1147.32,562.5,584.82,North,Delhi,UPI,Completed
+ORD-10316,2025-01-31,C060,Priya Singh,P501,Mixer Grinder,Appliances,1,5398.68,0.1,4858.81,3536.0,1322.81,North,Delhi,UPI,Completed
+ORD-10210,2025-02-02,C010,Diya Das,P104,Smart Watch,Electronics,2,7810.3,0.05,14839.57,10400.0,4439.57,West,Pune,Cash,Completed
+ORD-10210,2025-02-02,C010,Diya Das,P402,Backpack,Fashion,5,2230.59,0.15,9480.01,5500.0,3980.01,West,Pune,Cash,Completed
+ORD-10210,2025-02-02,C010,Diya Das,P503,Water Purifier,Appliances,4,14686.39,0.05,55808.28,39200.0,16608.28,West,Pune,Cash,Completed
+ORD-10306,2025-02-03,C024,Sneha Singh,P301,Notebook Pack,Stationery,5,252.07,0.0,1260.35,562.5,697.85,South,Hyderabad,UPI,Completed
+ORD-10306,2025-02-03,C024,Sneha Singh,P102,Smartphone,Electronics,4,25884.13,0.0,103536.52,75000.0,28536.52,South,Hyderabad,UPI,Completed
+ORD-10233,2025-02-06,C003,Aarav Patel,P503,Water Purifier,Appliances,3,13845.85,0.05,39460.67,29400.0,10060.67,South,Hyderabad,UPI,Completed
+ORD-10233,2025-02-06,C003,Aarav Patel,P301,Notebook Pack,Stationery,1,244.49,0.15,207.82,112.5,95.32,South,Hyderabad,UPI,Completed
+ORD-10233,2025-02-06,C003,Aarav Patel,P401,Running Shoes,Fashion,2,4502.05,0.15,7653.48,4950.0,2703.48,South,Hyderabad,UPI,Completed
+ORD-10028,2025-02-06,C045,Isha Patel,P301,Notebook Pack,Stationery,1,243.42,0.0,243.42,112.5,130.92,West,Ahmedabad,Net Banking,Returned
+ORD-10312,2025-02-12,C056,Priya Reddy,P203,Bookshelf,Furniture,1,6144.49,0.1,5530.04,3480.0,2050.04,South,Hyderabad,Net Banking,Completed
+ORD-10081,2025-02-15,C015,Rohan Patel,P202,Study Desk,Furniture,4,11472.63,0.1,41301.47,29760.0,11541.47,East,Bhubaneswar,Cash,Completed
+ORD-10125,2025-02-15,C007,Diya Sharma,P201,Office Chair,Furniture,4,7715.6,0.1,27776.16,18000.0,9776.16,East,Patna,UPI,Completed
+ORD-10125,2025-02-15,C007,Diya Sharma,P503,Water Purifier,Appliances,3,13371.99,0.1,36104.37,29400.0,6704.37,East,Patna,UPI,Completed
+ORD-10125,2025-02-15,C007,Diya Sharma,P502,Air Fryer,Appliances,2,7224.86,0.05,13727.23,9240.0,4487.23,East,Patna,UPI,Completed
+ORD-10182,2025-02-17,C044,Isha Reddy,P202,Study Desk,Furniture,4,11845.85,0.0,47383.4,29760.0,17623.4,North,Delhi,Net Banking,Completed
+ORD-10226,2025-02-18,C020,Sneha Reddy,P104,Smart Watch,Electronics,1,7829.28,0.0,7829.28,5200.0,2629.28,South,Bengaluru,Net Banking,Completed
+ORD-10226,2025-02-18,C020,Sneha Reddy,P503,Water Purifier,Appliances,2,14262.55,0.0,28525.1,19600.0,8925.1,South,Bengaluru,Net Banking,Completed
+ORD-10226,2025-02-18,C020,Sneha Reddy,P303,Printer Paper,Stationery,5,549.41,0.0,2747.05,1925.0,822.05,South,Bengaluru,Net Banking,Completed
+ORD-10317,2025-02-22,C053,Vikram Iyer,P401,Running Shoes,Fashion,3,4307.6,0.15,10984.38,7425.0,3559.38,West,Ahmedabad,Debit Card,Returned
+ORD-10388,2025-02-22,C034,Meera Das,P104,Smart Watch,Electronics,2,8257.42,0.0,16514.84,10400.0,6114.84,West,Pune,Net Banking,Completed
+ORD-10331,2025-02-25,C014,Rohan Reddy,P101,Laptop,Electronics,2,54059.91,0.05,102713.83,79200.0,23513.83,South,Hyderabad,Debit Card,Completed
+ORD-10113,2025-02-27,C054,Vikram Singh,P202,Study Desk,Furniture,2,12176.49,0.0,24352.98,14880.0,9472.98,West,Pune,Cash,Completed
+ORD-10113,2025-02-27,C054,Vikram Singh,P401,Running Shoes,Fashion,3,4504.02,0.15,11485.25,7425.0,4060.25,West,Pune,Cash,Completed
+ORD-10113,2025-02-27,C054,Vikram Singh,P303,Printer Paper,Stationery,2,553.4,0.1,996.12,770.0,226.12,West,Pune,Cash,Completed
+ORD-10031,2025-03-03,C039,Arjun Patel,P302,Pen Set,Stationery,4,405.58,0.0,1622.32,640.0,982.32,South,Chennai,Credit Card,Returned
+ORD-10320,2025-03-05,C013,Rohan Sharma,P402,Backpack,Fashion,3,2307.46,0.1,6230.14,3300.0,2930.14,West,Pune,Debit Card,Completed
+ORD-10320,2025-03-05,C013,Rohan Sharma,P502,Air Fryer,Appliances,4,7055.77,0.05,26811.93,18480.0,8331.93,West,Pune,Debit Card,Completed
+ORD-10362,2025-03-07,C016,Rohan Das,P102,Smartphone,Electronics,1,23857.39,0.1,21471.65,18750.0,2721.65,South,Chennai,UPI,Completed
+ORD-10362,2025-03-07,C016,Rohan Das,P203,Bookshelf,Furniture,3,6205.83,0.0,18617.49,10440.0,8177.49,South,Chennai,UPI,Completed
+ORD-10362,2025-03-07,C016,Rohan Das,P104,Smart Watch,Electronics,4,8221.53,0.0,32886.12,20800.0,12086.12,South,Chennai,UPI,Completed
+ORD-10385,2025-03-11,C005,Aarav Iyer,P303,Printer Paper,Stationery,1,528.1,0.0,528.1,385.0,143.1,North,Delhi,Cash,Completed
+ORD-10133,2025-03-15,C024,Sneha Singh,P302,Pen Set,Stationery,1,404.06,0.05,383.86,160.0,223.86,South,Hyderabad,Net Banking,Completed
+ORD-10144,2025-03-17,C023,Sneha Iyer,P302,Pen Set,Stationery,1,386.64,0.1,347.98,160.0,187.98,North,Jaipur,Credit Card,Completed
+ORD-10371,2025-03-18,C035,Meera Iyer,P201,Office Chair,Furniture,3,7207.12,0.0,21621.36,13500.0,8121.36,North,Chandigarh,UPI,Completed
+ORD-10371,2025-03-18,C035,Meera Iyer,P402,Backpack,Fashion,5,2090.8,0.0,10454.0,5500.0,4954.0,North,Chandigarh,UPI,Completed
+ORD-10371,2025-03-18,C035,Meera Iyer,P301,Notebook Pack,Stationery,5,253.73,0.15,1078.35,562.5,515.85,North,Chandigarh,UPI,Completed
+ORD-10003,2025-03-19,C017,Rohan Iyer,P403,Jacket,Fashion,3,3673.45,0.0,11020.35,5928.0,5092.35,North,Chandigarh,Debit Card,Completed
+ORD-10377,2025-03-19,C018,Rohan Singh,P201,Office Chair,Furniture,5,7152.98,0.1,32188.41,22500.0,9688.41,West,Mumbai,Credit Card,Completed
+ORD-10377,2025-03-19,C018,Rohan Singh,P301,Notebook Pack,Stationery,5,251.33,0.0,1256.65,562.5,694.15,West,Mumbai,Credit Card,Completed
+ORD-10300,2025-03-22,C056,Priya Reddy,P202,Study Desk,Furniture,5,11995.88,0.15,50982.49,37200.0,13782.49,South,Hyderabad,Credit Card,Completed
+ORD-10405,2025-03-24,C033,Meera Patel,P201,Office Chair,Furniture,4,7281.48,0.05,27669.62,18000.0,9669.62,South,Chennai,Cash,Completed
+ORD-10029,2025-03-30,C057,Priya Patel,P502,Air Fryer,Appliances,3,6721.17,0.1,18147.16,13860.0,4287.16,East,Bhubaneswar,Debit Card,Completed
+ORD-10305,2025-04-02,C049,Vikram Sharma,P301,Notebook Pack,Stationery,2,249.3,0.05,473.67,225.0,248.67,North,Jaipur,Credit Card,Completed
+ORD-10141,2025-04-04,C055,Priya Sharma,P301,Notebook Pack,Stationery,3,242.33,0.0,726.99,337.5,389.49,South,Hyderabad,Net Banking,Completed
+ORD-10141,2025-04-04,C055,Priya Sharma,P302,Pen Set,Stationery,5,395.23,0.0,1976.15,800.0,1176.15,South,Hyderabad,Net Banking,Completed
+ORD-10141,2025-04-04,C055,Priya Sharma,P201,Office Chair,Furniture,4,7221.04,0.0,28884.16,18000.0,10884.16,South,Hyderabad,Net Banking,Completed
+ORD-10190,2025-04-08,C015,Rohan Patel,P402,Backpack,Fashion,4,2264.95,0.2,7247.84,4400.0,2847.84,East,Bhubaneswar,Net Banking,Completed
+ORD-10190,2025-04-08,C015,Rohan Patel,P202,Study Desk,Furniture,2,12027.71,0.0,24055.42,14880.0,9175.42,East,Bhubaneswar,Net Banking,Completed
+ORD-10190,2025-04-08,C015,Rohan Patel,P104,Smart Watch,Electronics,1,8334.29,0.2,6667.43,5200.0,1467.43,East,Bhubaneswar,Net Banking,Completed
+ORD-10008,2025-04-09,C044,Isha Reddy,P401,Running Shoes,Fashion,4,4497.3,0.0,17989.2,9900.0,8089.2,North,Delhi,UPI,Completed
+ORD-10338,2025-04-12,C004,Aarav Das,P202,Study Desk,Furniture,3,12075.76,0.15,30793.19,22320.0,8473.19,North,Jaipur,Debit Card,Completed
+ORD-10406,2025-04-13,C060,Priya Singh,P202,Study Desk,Furniture,1,12379.63,0.1,11141.67,7440.0,3701.67,North,Delhi,UPI,Returned
+ORD-10010,2025-04-15,C056,Priya Reddy,P101,Laptop,Electronics,3,52705.01,0.05,150209.28,118800.0,31409.28,South,Hyderabad,Credit Card,Cancelled
+ORD-10271,2025-04-23,C035,Meera Iyer,P102,Smartphone,Electronics,2,26217.97,0.0,52435.94,37500.0,14935.94,North,Chandigarh,UPI,Completed
+ORD-10271,2025-04-23,C035,Meera Iyer,P104,Smart Watch,Electronics,1,7606.89,0.0,7606.89,5200.0,2406.89,North,Chandigarh,UPI,Completed
+ORD-10350,2025-04-24,C039,Arjun Patel,P202,Study Desk,Furniture,2,11676.12,0.2,18681.79,14880.0,3801.79,South,Chennai,Credit Card,Completed
+ORD-10344,2025-04-26,C037,Arjun Sharma,P102,Smartphone,Electronics,5,24150.85,0.05,114716.54,93750.0,20966.54,South,Chennai,UPI,Completed
+ORD-10150,2025-04-27,C029,Kabir Iyer,P203,Bookshelf,Furniture,1,6176.85,0.1,5559.17,3480.0,2079.17,East,Kolkata,Net Banking,Completed
+ORD-10117,2025-04-29,C045,Isha Patel,P402,Backpack,Fashion,5,2177.93,0.1,9800.68,5500.0,4300.68,West,Ahmedabad,Credit Card,Completed
+ORD-10203,2025-04-30,C018,Rohan Singh,P303,Printer Paper,Stationery,4,560.04,0.0,2240.16,1540.0,700.16,West,Mumbai,UPI,Completed
+ORD-10353,2025-05-05,C012,Diya Singh,P104,Smart Watch,Electronics,3,7953.52,0.0,23860.56,15600.0,8260.56,North,Jaipur,UPI,Completed
+ORD-10333,2025-05-05,C008,Diya Reddy,P303,Printer Paper,Stationery,2,533.72,0.05,1014.07,770.0,244.07,East,Patna,Cash,Cancelled
+ORD-10066,2025-05-07,C053,Vikram Iyer,P201,Office Chair,Furniture,4,7615.58,0.2,24369.86,18000.0,6369.86,West,Ahmedabad,Debit Card,Completed
+ORD-10066,2025-05-07,C053,Vikram Iyer,P301,Notebook Pack,Stationery,4,259.17,0.0,1036.68,450.0,586.68,West,Ahmedabad,Debit Card,Completed
+ORD-10066,2025-05-07,C053,Vikram Iyer,P401,Running Shoes,Fashion,3,4473.04,0.05,12748.16,7425.0,5323.16,West,Ahmedabad,Debit Card,Completed
+ORD-10209,2025-05-12,C012,Diya Singh,P201,Office Chair,Furniture,4,7298.01,0.15,24813.23,18000.0,6813.23,North,Jaipur,Credit Card,Completed
+ORD-10199,2025-05-15,C050,Vikram Reddy,P502,Air Fryer,Appliances,5,6963.17,0.0,34815.85,23100.0,11715.85,East,Kolkata,Debit Card,Completed
+ORD-10301,2025-05-15,C005,Aarav Iyer,P302,Pen Set,Stationery,4,412.92,0.0,1651.68,640.0,1011.68,North,Delhi,Cash,Completed
+ORD-10064,2025-05-15,C024,Sneha Singh,P201,Office Chair,Furniture,1,7820.6,0.05,7429.57,4500.0,2929.57,South,Hyderabad,UPI,Completed
+ORD-10022,2025-05-18,C051,Vikram Patel,P101,Laptop,Electronics,5,55528.23,0.15,235994.98,198000.0,37994.98,West,Mumbai,UPI,Completed
+ORD-10050,2025-05-20,C053,Vikram Iyer,P203,Bookshelf,Furniture,1,6005.01,0.05,5704.76,3480.0,2224.76,West,Ahmedabad,Debit Card,Completed
+ORD-10050,2025-05-20,C053,Vikram Iyer,P301,Notebook Pack,Stationery,4,253.73,0.15,862.68,450.0,412.68,West,Ahmedabad,Debit Card,Completed
+ORD-10050,2025-05-20,C053,Vikram Iyer,P201,Office Chair,Furniture,1,7480.63,0.0,7480.63,4500.0,2980.63,West,Ahmedabad,Debit Card,Completed
+ORD-10166,2025-05-21,C012,Diya Singh,P203,Bookshelf,Furniture,4,6103.11,0.2,19529.95,13920.0,5609.95,North,Jaipur,Net Banking,Completed
+ORD-10058,2025-05-23,C042,Arjun Singh,P101,Laptop,Electronics,3,53162.49,0.1,143538.72,118800.0,24738.72,North,Jaipur,Credit Card,Completed
+ORD-10291,2025-05-25,C046,Isha Das,P503,Water Purifier,Appliances,1,13667.34,0.05,12983.97,9800.0,3183.97,South,Hyderabad,Net Banking,Completed
+ORD-10258,2025-05-29,C030,Kabir Singh,P402,Backpack,Fashion,4,2134.96,0.0,8539.84,4400.0,4139.84,East,Patna,Debit Card,Completed
+ORD-10325,2025-05-30,C050,Vikram Reddy,P201,Office Chair,Furniture,1,7449.75,0.05,7077.26,4500.0,2577.26,East,Kolkata,Debit Card,Completed
+ORD-10228,2025-05-31,C046,Isha Das,P202,Study Desk,Furniture,3,11872.89,0.1,32056.8,22320.0,9736.8,South,Hyderabad,UPI,Completed
+ORD-10162,2025-06-01,C033,Meera Patel,P401,Running Shoes,Fashion,4,4350.99,0.15,14793.37,9900.0,4893.37,South,Chennai,UPI,Completed
+ORD-10243,2025-06-04,C060,Priya Singh,P101,Laptop,Electronics,3,52788.36,0.0,158365.08,118800.0,39565.08,North,Delhi,UPI,Completed
+ORD-10243,2025-06-04,C060,Priya Singh,P403,Jacket,Fashion,5,3767.39,0.0,18836.95,9880.0,8956.95,North,Delhi,UPI,Completed
+ORD-10397,2025-06-06,C016,Rohan Das,P103,Headphones,Electronics,3,2919.62,0.05,8320.92,4950.0,3370.92,South,Chennai,Net Banking,Completed
+ORD-10381,2025-06-10,C029,Kabir Iyer,P103,Headphones,Electronics,1,3041.62,0.05,2889.54,1650.0,1239.54,East,Kolkata,UPI,Completed
+ORD-10277,2025-06-10,C042,Arjun Singh,P301,Notebook Pack,Stationery,4,249.53,0.05,948.21,450.0,498.21,North,Jaipur,Debit Card,Completed
+ORD-10277,2025-06-10,C042,Arjun Singh,P103,Headphones,Electronics,3,2864.72,0.05,8164.45,4950.0,3214.45,North,Jaipur,Debit Card,Completed
+ORD-10277,2025-06-10,C042,Arjun Singh,P203,Bookshelf,Furniture,5,6051.11,0.1,27229.99,17400.0,9829.99,North,Jaipur,Debit Card,Completed
+ORD-10044,2025-06-11,C009,Diya Patel,P101,Laptop,Electronics,2,53036.62,0.1,95465.92,79200.0,16265.92,East,Kolkata,Cash,Completed
+ORD-10044,2025-06-11,C009,Diya Patel,P403,Jacket,Fashion,5,3956.04,0.1,17802.18,9880.0,7922.18,East,Kolkata,Cash,Completed
+ORD-10339,2025-06-12,C013,Rohan Sharma,P301,Notebook Pack,Stationery,5,237.78,0.2,951.12,562.5,388.62,West,Pune,Cash,Completed
+ORD-10001,2025-06-13,C040,Arjun Das,P401,Running Shoes,Fashion,4,4471.52,0.0,17886.08,9900.0,7986.08,East,Patna,Debit Card,Completed
+ORD-10001,2025-06-13,C040,Arjun Das,P302,Pen Set,Stationery,3,402.37,0.0,1207.11,480.0,727.11,East,Patna,Debit Card,Completed
+ORD-10336,2025-06-17,C043,Isha Sharma,P301,Notebook Pack,Stationery,2,238.36,0.1,429.05,225.0,204.05,East,Patna,UPI,Completed
+ORD-10359,2025-06-18,C035,Meera Iyer,P101,Laptop,Electronics,5,53909.86,0.0,269549.3,198000.0,71549.3,North,Chandigarh,Credit Card,Completed
+ORD-10071,2025-06-19,C032,Meera Reddy,P303,Printer Paper,Stationery,4,538.94,0.05,2047.97,1540.0,507.97,South,Hyderabad,UPI,Completed
+ORD-10071,2025-06-19,C032,Meera Reddy,P401,Running Shoes,Fashion,2,4658.75,0.0,9317.5,4950.0,4367.5,South,Hyderabad,UPI,Completed
+ORD-10019,2025-06-20,C059,Priya Iyer,P403,Jacket,Fashion,3,3685.91,0.1,9951.96,5928.0,4023.96,North,Delhi,UPI,Completed
+ORD-10112,2025-06-20,C058,Priya Das,P501,Mixer Grinder,Appliances,2,5329.8,0.2,8527.68,7072.0,1455.68,East,Bhubaneswar,Net Banking,Completed
+ORD-10202,2025-06-28,C046,Isha Das,P502,Air Fryer,Appliances,2,7038.0,0.05,13372.2,9240.0,4132.2,South,Hyderabad,Cash,Completed
+ORD-10090,2025-07-01,C036,Meera Singh,P101,Laptop,Electronics,3,55669.86,0.0,167009.58,118800.0,48209.58,West,Mumbai,UPI,Completed
+ORD-10090,2025-07-01,C036,Meera Singh,P103,Headphones,Electronics,5,3119.19,0.15,13256.56,8250.0,5006.56,West,Mumbai,UPI,Completed
+ORD-10090,2025-07-01,C036,Meera Singh,P104,Smart Watch,Electronics,3,8067.71,0.0,24203.13,15600.0,8603.13,West,Mumbai,UPI,Completed
+ORD-10074,2025-07-07,C009,Diya Patel,P104,Smart Watch,Electronics,5,7874.63,0.05,37404.49,26000.0,11404.49,East,Kolkata,Cash,Completed
+ORD-10074,2025-07-07,C009,Diya Patel,P301,Notebook Pack,Stationery,1,239.18,0.0,239.18,112.5,126.68,East,Kolkata,Cash,Completed
+ORD-10074,2025-07-07,C009,Diya Patel,P302,Pen Set,Stationery,2,380.71,0.05,723.35,320.0,403.35,East,Kolkata,Cash,Completed
+ORD-10351,2025-07-11,C044,Isha Reddy,P303,Printer Paper,Stationery,4,543.38,0.15,1847.49,1540.0,307.49,North,Delhi,Cash,Completed
+ORD-10049,2025-07-14,C025,Kabir Sharma,P203,Bookshelf,Furniture,5,5975.14,0.1,26888.13,17400.0,9488.13,East,Patna,UPI,Completed
+ORD-10106,2025-07-14,C025,Kabir Sharma,P501,Mixer Grinder,Appliances,3,5069.17,0.0,15207.51,10608.0,4599.51,East,Patna,UPI,Returned
+ORD-10195,2025-07-14,C014,Rohan Reddy,P401,Running Shoes,Fashion,1,4477.29,0.05,4253.43,2475.0,1778.43,South,Hyderabad,UPI,Completed
+ORD-10048,2025-07-14,C032,Meera Reddy,P102,Smartphone,Electronics,4,23855.88,0.15,81109.99,75000.0,6109.99,South,Hyderabad,Net Banking,Completed
+ORD-10364,2025-07-15,C009,Diya Patel,P103,Headphones,Electronics,3,2956.16,0.0,8868.48,4950.0,3918.48,East,Kolkata,Net Banking,Completed
+ORD-10360,2025-07-15,C036,Meera Singh,P103,Headphones,Electronics,1,3052.0,0.0,3052.0,1650.0,1402.0,West,Mumbai,Cash,Completed
+ORD-10020,2025-07-18,C006,Aarav Singh,P303,Printer Paper,Stationery,5,544.37,0.0,2721.85,1925.0,796.85,East,Patna,Cash,Completed
+ORD-10302,2025-07-19,C013,Rohan Sharma,P402,Backpack,Fashion,5,2236.21,0.1,10062.94,5500.0,4562.94,West,Pune,Net Banking,Completed
+ORD-10302,2025-07-19,C013,Rohan Sharma,P201,Office Chair,Furniture,5,7672.06,0.1,34524.27,22500.0,12024.27,West,Pune,Net Banking,Completed
+ORD-10408,2025-07-20,C002,Aarav Reddy,P401,Running Shoes,Fashion,2,4706.58,0.1,8471.84,4950.0,3521.84,East,Bhubaneswar,Debit Card,Completed
+ORD-10408,2025-07-20,C002,Aarav Reddy,P303,Printer Paper,Stationery,1,575.92,0.15,489.53,385.0,104.53,East,Bhubaneswar,Debit Card,Completed
+ORD-10278,2025-07-21,C035,Meera Iyer,P401,Running Shoes,Fashion,5,4547.79,0.0,22738.95,12375.0,10363.95,North,Chandigarh,UPI,Completed
+ORD-10248,2025-07-22,C056,Priya Reddy,P101,Laptop,Electronics,3,52902.73,0.15,134901.96,118800.0,16101.96,South,Hyderabad,Credit Card,Completed
+ORD-10248,2025-07-22,C056,Priya Reddy,P503,Water Purifier,Appliances,3,13661.98,0.1,36887.35,29400.0,7487.35,South,Hyderabad,Credit Card,Completed
+ORD-10281,2025-07-24,C021,Sneha Patel,P302,Pen Set,Stationery,4,387.72,0.0,1550.88,640.0,910.88,North,Jaipur,Credit Card,Completed
+ORD-10093,2025-07-26,C034,Meera Das,P203,Bookshelf,Furniture,4,5937.0,0.1,21373.2,13920.0,7453.2,West,Pune,Cash,Completed
+ORD-10093,2025-07-26,C034,Meera Das,P301,Notebook Pack,Stationery,5,257.4,0.05,1222.65,562.5,660.15,West,Pune,Cash,Completed
+ORD-10013,2025-07-26,C057,Priya Patel,P104,Smart Watch,Electronics,3,7896.74,0.1,21321.2,15600.0,5721.2,East,Bhubaneswar,Cash,Completed
+ORD-10013,2025-07-26,C057,Priya Patel,P503,Water Purifier,Appliances,3,13743.99,0.2,32985.58,29400.0,3585.58,East,Bhubaneswar,Cash,Completed
+ORD-10013,2025-07-26,C057,Priya Patel,P501,Mixer Grinder,Appliances,5,5091.28,0.05,24183.58,17680.0,6503.58,East,Bhubaneswar,Cash,Completed
+ORD-10093,2025-07-26,C034,Meera Das,P103,Headphones,Electronics,1,2972.39,0.0,2972.39,1650.0,1322.39,West,Pune,Cash,Completed
+ORD-10040,2025-07-28,C057,Priya Patel,P302,Pen Set,Stationery,2,418.05,0.0,836.1,320.0,516.1,East,Bhubaneswar,UPI,Cancelled
+ORD-10040,2025-07-28,C057,Priya Patel,P303,Printer Paper,Stationery,1,576.76,0.1,519.08,385.0,134.08,East,Bhubaneswar,UPI,Cancelled
+ORD-10184,2025-07-29,C025,Kabir Sharma,P403,Jacket,Fashion,1,3680.44,0.05,3496.42,1976.0,1520.42,East,Patna,UPI,Completed
+ORD-10280,2025-08-01,C006,Aarav Singh,P501,Mixer Grinder,Appliances,2,5172.05,0.15,8792.49,7072.0,1720.49,East,Patna,Net Banking,Completed
+ORD-10224,2025-08-01,C006,Aarav Singh,P104,Smart Watch,Electronics,5,7793.36,0.05,37018.46,26000.0,11018.46,East,Patna,Credit Card,Returned
+ORD-10034,2025-08-01,C032,Meera Reddy,P104,Smart Watch,Electronics,4,7667.59,0.15,26069.81,20800.0,5269.81,South,Hyderabad,UPI,Completed
+ORD-10034,2025-08-01,C032,Meera Reddy,P502,Air Fryer,Appliances,5,6716.57,0.1,30224.56,23100.0,7124.56,South,Hyderabad,UPI,Completed
+ORD-10307,2025-08-04,C022,Sneha Das,P301,Notebook Pack,Stationery,3,261.22,0.0,783.66,337.5,446.16,East,Bhubaneswar,Credit Card,Completed
+ORD-10324,2025-08-04,C004,Aarav Das,P301,Notebook Pack,Stationery,2,254.6,0.05,483.74,225.0,258.74,North,Jaipur,Debit Card,Completed
+ORD-10324,2025-08-04,C004,Aarav Das,P402,Backpack,Fashion,2,2189.27,0.05,4159.61,2200.0,1959.61,North,Jaipur,Debit Card,Completed
+ORD-10349,2025-08-07,C036,Meera Singh,P203,Bookshelf,Furniture,1,5860.16,0.15,4981.14,3480.0,1501.14,West,Mumbai,Debit Card,Completed
+ORD-10417,2025-08-09,C024,Sneha Singh,P401,Running Shoes,Fashion,3,4686.81,0.1,12654.39,7425.0,5229.39,South,Hyderabad,UPI,Completed
+ORD-10417,2025-08-09,C024,Sneha Singh,P102,Smartphone,Electronics,4,24726.12,0.05,93959.26,75000.0,18959.26,South,Hyderabad,UPI,Completed
+ORD-10047,2025-08-09,C033,Meera Patel,P501,Mixer Grinder,Appliances,4,5040.38,0.0,20161.52,14144.0,6017.52,South,Chennai,Cash,Returned
+ORD-10168,2025-08-09,C021,Sneha Patel,P102,Smartphone,Electronics,4,25986.72,0.0,103946.88,75000.0,28946.88,North,Jaipur,UPI,Completed
+ORD-10015,2025-08-11,C051,Vikram Patel,P301,Notebook Pack,Stationery,2,256.8,0.1,462.24,225.0,237.24,West,Mumbai,Net Banking,Returned
+ORD-10272,2025-08-11,C046,Isha Das,P501,Mixer Grinder,Appliances,3,5249.5,0.2,12598.8,10608.0,1990.8,South,Hyderabad,UPI,Completed
+ORD-10272,2025-08-11,C046,Isha Das,P102,Smartphone,Electronics,1,24394.04,0.0,24394.04,18750.0,5644.04,South,Hyderabad,UPI,Completed
+ORD-10253,2025-08-11,C040,Arjun Das,P502,Air Fryer,Appliances,5,7026.02,0.0,35130.1,23100.0,12030.1,East,Patna,Debit Card,Completed
+ORD-10110,2025-08-13,C039,Arjun Patel,P203,Bookshelf,Furniture,1,5791.4,0.05,5501.83,3480.0,2021.83,South,Chennai,Cash,Completed
+ORD-10110,2025-08-13,C039,Arjun Patel,P301,Notebook Pack,Stationery,1,262.33,0.0,262.33,112.5,149.83,South,Chennai,Cash,Completed
+ORD-10110,2025-08-13,C039,Arjun Patel,P201,Office Chair,Furniture,5,7468.7,0.0,37343.5,22500.0,14843.5,South,Chennai,Cash,Completed
+ORD-10130,2025-08-13,C058,Priya Das,P103,Headphones,Electronics,1,3096.93,0.0,3096.93,1650.0,1446.93,East,Bhubaneswar,UPI,Completed
+ORD-10257,2025-08-16,C036,Meera Singh,P102,Smartphone,Electronics,3,24290.67,0.15,61941.21,56250.0,5691.21,West,Mumbai,Net Banking,Returned
+ORD-10409,2025-08-16,C060,Priya Singh,P303,Printer Paper,Stationery,5,551.15,0.15,2342.39,1925.0,417.39,North,Delhi,Net Banking,Completed
+ORD-10407,2025-08-18,C021,Sneha Patel,P503,Water Purifier,Appliances,3,13300.9,0.05,37907.56,29400.0,8507.56,North,Jaipur,Credit Card,Returned
+ORD-10214,2025-08-19,C052,Vikram Das,P302,Pen Set,Stationery,1,406.23,0.0,406.23,160.0,246.23,West,Mumbai,Net Banking,Completed
+ORD-10170,2025-08-20,C011,Diya Iyer,P403,Jacket,Fashion,3,3666.02,0.0,10998.06,5928.0,5070.06,East,Bhubaneswar,Cash,Completed
+ORD-10174,2025-08-22,C019,Sneha Sharma,P502,Air Fryer,Appliances,1,7349.18,0.05,6981.72,4620.0,2361.72,West,Ahmedabad,UPI,Completed
+ORD-10352,2025-08-23,C027,Kabir Patel,P202,Study Desk,Furniture,3,12178.14,0.1,32880.98,22320.0,10560.98,South,Bengaluru,Debit Card,Completed
+ORD-10352,2025-08-23,C027,Kabir Patel,P103,Headphones,Electronics,5,2924.6,0.15,12429.55,8250.0,4179.55,South,Bengaluru,Debit Card,Completed
+ORD-10352,2025-08-23,C027,Kabir Patel,P203,Bookshelf,Furniture,1,6068.76,0.05,5765.32,3480.0,2285.32,South,Bengaluru,Debit Card,Completed
+ORD-10208,2025-08-26,C033,Meera Patel,P503,Water Purifier,Appliances,1,14617.51,0.0,14617.51,9800.0,4817.51,South,Chennai,Cash,Completed
+ORD-10283,2025-08-29,C021,Sneha Patel,P403,Jacket,Fashion,5,3762.81,0.0,18814.05,9880.0,8934.05,North,Jaipur,Net Banking,Completed
+ORD-10070,2025-08-30,C007,Diya Sharma,P403,Jacket,Fashion,2,3611.71,0.05,6862.25,3952.0,2910.25,East,Patna,UPI,Completed
+ORD-10070,2025-08-30,C007,Diya Sharma,P203,Bookshelf,Furniture,5,6073.14,0.15,25810.85,17400.0,8410.85,East,Patna,UPI,Completed
+ORD-10128,2025-08-30,C006,Aarav Singh,P202,Study Desk,Furniture,3,12383.04,0.0,37149.12,22320.0,14829.12,East,Patna,UPI,Completed
+ORD-10128,2025-08-30,C006,Aarav Singh,P103,Headphones,Electronics,1,3108.24,0.1,2797.42,1650.0,1147.42,East,Patna,UPI,Completed
+ORD-10181,2025-08-31,C026,Kabir Reddy,P402,Backpack,Fashion,1,2098.5,0.0,2098.5,1100.0,998.5,West,Mumbai,Cash,Completed
+ORD-10181,2025-08-31,C026,Kabir Reddy,P501,Mixer Grinder,Appliances,4,5237.01,0.2,16758.43,14144.0,2614.43,West,Mumbai,Cash,Completed
+ORD-10018,2025-09-01,C020,Sneha Reddy,P502,Air Fryer,Appliances,1,6810.76,0.0,6810.76,4620.0,2190.76,South,Bengaluru,Net Banking,Completed
+ORD-10418,2025-09-03,C024,Sneha Singh,P104,Smart Watch,Electronics,5,7669.44,0.0,38347.2,26000.0,12347.2,South,Hyderabad,Credit Card,Completed
+ORD-10188,2025-09-04,C038,Arjun Reddy,P503,Water Purifier,Appliances,1,14038.44,0.1,12634.6,9800.0,2834.6,East,Bhubaneswar,UPI,Completed
+ORD-10096,2025-09-05,C032,Meera Reddy,P501,Mixer Grinder,Appliances,5,5314.04,0.15,22584.67,17680.0,4904.67,South,Hyderabad,Net Banking,Completed
+ORD-10096,2025-09-05,C032,Meera Reddy,P301,Notebook Pack,Stationery,3,242.61,0.1,655.05,337.5,317.55,South,Hyderabad,Net Banking,Completed
+ORD-10096,2025-09-05,C032,Meera Reddy,P401,Running Shoes,Fashion,1,4285.41,0.2,3428.33,2475.0,953.33,South,Hyderabad,Net Banking,Completed
+ORD-10398,2025-09-08,C018,Rohan Singh,P301,Notebook Pack,Stationery,2,247.57,0.0,495.14,225.0,270.14,West,Mumbai,Cash,Returned
+ORD-10398,2025-09-08,C018,Rohan Singh,P101,Laptop,Electronics,4,55157.64,0.0,220630.56,158400.0,62230.56,West,Mumbai,Cash,Returned
+ORD-10231,2025-09-09,C031,Meera Sharma,P401,Running Shoes,Fashion,3,4341.03,0.0,13023.09,7425.0,5598.09,West,Ahmedabad,Cash,Returned
+ORD-10231,2025-09-09,C031,Meera Sharma,P101,Laptop,Electronics,5,56884.6,0.0,284423.0,198000.0,86423.0,West,Ahmedabad,Cash,Returned
+ORD-10231,2025-09-09,C031,Meera Sharma,P202,Study Desk,Furniture,1,11419.48,0.05,10848.51,7440.0,3408.51,West,Ahmedabad,Cash,Returned
+ORD-10345,2025-09-11,C033,Meera Patel,P501,Mixer Grinder,Appliances,5,5185.9,0.1,23336.55,17680.0,5656.55,South,Chennai,Net Banking,Completed
+ORD-10177,2025-09-13,C051,Vikram Patel,P403,Jacket,Fashion,1,3762.63,0.0,3762.63,1976.0,1786.63,West,Mumbai,UPI,Cancelled
+ORD-10177,2025-09-13,C051,Vikram Patel,P102,Smartphone,Electronics,2,25265.75,0.15,42951.78,37500.0,5451.78,West,Mumbai,UPI,Cancelled
+ORD-10161,2025-09-18,C033,Meera Patel,P102,Smartphone,Electronics,3,24844.6,0.15,63353.73,56250.0,7103.73,South,Chennai,Net Banking,Returned
+ORD-10161,2025-09-18,C033,Meera Patel,P202,Study Desk,Furniture,2,11853.97,0.1,21337.15,14880.0,6457.15,South,Chennai,Net Banking,Returned
+ORD-10161,2025-09-18,C033,Meera Patel,P302,Pen Set,Stationery,1,387.31,0.0,387.31,160.0,227.31,South,Chennai,Net Banking,Returned
+ORD-10023,2025-09-21,C026,Kabir Reddy,P401,Running Shoes,Fashion,1,4648.24,0.1,4183.42,2475.0,1708.42,West,Mumbai,Debit Card,Completed
+ORD-10242,2025-09-22,C054,Vikram Singh,P201,Office Chair,Furniture,5,7702.57,0.0,38512.85,22500.0,16012.85,West,Pune,Cash,Returned
+ORD-10073,2025-09-23,C006,Aarav Singh,P503,Water Purifier,Appliances,3,14104.82,0.2,33851.57,29400.0,4451.57,East,Patna,Debit Card,Completed
+ORD-10154,2025-09-24,C006,Aarav Singh,P503,Water Purifier,Appliances,5,14187.93,0.05,67392.67,49000.0,18392.67,East,Patna,Debit Card,Completed
+ORD-10140,2025-10-02,C042,Arjun Singh,P104,Smart Watch,Electronics,3,7859.15,0.15,20040.83,15600.0,4440.83,North,Jaipur,Debit Card,Cancelled
+ORD-10189,2025-10-02,C053,Vikram Iyer,P402,Backpack,Fashion,5,2200.63,0.05,10452.99,5500.0,4952.99,West,Ahmedabad,UPI,Completed
+ORD-10069,2025-10-03,C034,Meera Das,P101,Laptop,Electronics,2,55964.18,0.1,100735.52,79200.0,21535.52,West,Pune,Credit Card,Completed
+ORD-10042,2025-10-04,C026,Kabir Reddy,P101,Laptop,Electronics,2,57301.43,0.1,103142.57,79200.0,23942.57,West,Mumbai,Credit Card,Completed
+ORD-10056,2025-10-05,C019,Sneha Sharma,P501,Mixer Grinder,Appliances,2,5002.23,0.0,10004.46,7072.0,2932.46,West,Ahmedabad,Cash,Completed
+ORD-10265,2025-10-05,C030,Kabir Singh,P103,Headphones,Electronics,2,2960.87,0.05,5625.65,3300.0,2325.65,East,Patna,Credit Card,Completed
+ORD-10276,2025-10-06,C042,Arjun Singh,P402,Backpack,Fashion,5,2300.53,0.05,10927.52,5500.0,5427.52,North,Jaipur,Net Banking,Completed
+ORD-10017,2025-10-07,C054,Vikram Singh,P402,Backpack,Fashion,5,2133.22,0.0,10666.1,5500.0,5166.1,West,Pune,UPI,Completed
+ORD-10205,2025-10-07,C027,Kabir Patel,P302,Pen Set,Stationery,3,404.79,0.15,1032.21,480.0,552.21,South,Bengaluru,Debit Card,Completed
+ORD-10156,2025-10-09,C051,Vikram Patel,P303,Printer Paper,Stationery,3,575.54,0.0,1726.62,1155.0,571.62,West,Mumbai,Net Banking,Completed
+ORD-10156,2025-10-09,C051,Vikram Patel,P501,Mixer Grinder,Appliances,4,4972.82,0.2,15913.02,14144.0,1769.02,West,Mumbai,Net Banking,Completed
+ORD-10156,2025-10-09,C051,Vikram Patel,P103,Headphones,Electronics,3,2943.2,0.0,8829.6,4950.0,3879.6,West,Mumbai,Net Banking,Completed
+ORD-10315,2025-10-14,C033,Meera Patel,P301,Notebook Pack,Stationery,4,242.66,0.0,970.64,450.0,520.64,South,Chennai,UPI,Completed
+ORD-10041,2025-10-17,C053,Vikram Iyer,P101,Laptop,Electronics,4,52317.66,0.05,198807.11,158400.0,40407.11,West,Ahmedabad,Cash,Completed
+ORD-10063,2025-10-17,C024,Sneha Singh,P302,Pen Set,Stationery,1,395.94,0.15,336.55,160.0,176.55,South,Hyderabad,Credit Card,Completed
+ORD-10414,2025-10-24,C060,Priya Singh,P302,Pen Set,Stationery,2,411.96,0.05,782.72,320.0,462.72,North,Delhi,Cash,Completed
+ORD-10142,2025-10-25,C002,Aarav Reddy,P301,Notebook Pack,Stationery,3,253.33,0.15,645.99,337.5,308.49,East,Bhubaneswar,Debit Card,Completed
+ORD-10157,2025-10-26,C018,Rohan Singh,P502,Air Fryer,Appliances,2,7143.39,0.05,13572.44,9240.0,4332.44,West,Mumbai,UPI,Completed
+ORD-10157,2025-10-26,C018,Rohan Singh,P501,Mixer Grinder,Appliances,1,5222.62,0.15,4439.23,3536.0,903.23,West,Mumbai,UPI,Completed
+ORD-10157,2025-10-26,C018,Rohan Singh,P303,Printer Paper,Stationery,4,566.27,0.05,2151.83,1540.0,611.83,West,Mumbai,UPI,Completed
+ORD-10309,2025-10-28,C052,Vikram Das,P402,Backpack,Fashion,5,2246.1,0.05,10668.98,5500.0,5168.98,West,Mumbai,Cash,Completed
+ORD-10322,2025-10-29,C013,Rohan Sharma,P301,Notebook Pack,Stationery,3,244.56,0.05,697.0,337.5,359.5,West,Pune,Cash,Completed
+ORD-10132,2025-10-29,C028,Kabir Das,P503,Water Purifier,Appliances,2,14328.62,0.05,27224.38,19600.0,7624.38,South,Chennai,UPI,Completed
+ORD-10308,2025-10-30,C015,Rohan Patel,P403,Jacket,Fashion,5,3622.22,0.0,18111.1,9880.0,8231.1,East,Bhubaneswar,Net Banking,Returned
+ORD-10102,2025-10-31,C016,Rohan Das,P202,Study Desk,Furniture,4,12050.84,0.0,48203.36,29760.0,18443.36,South,Chennai,Cash,Cancelled
+ORD-10102,2025-10-31,C016,Rohan Das,P403,Jacket,Fashion,1,3646.85,0.1,3282.16,1976.0,1306.16,South,Chennai,Cash,Cancelled
+ORD-10102,2025-10-31,C016,Rohan Das,P503,Water Purifier,Appliances,3,13726.25,0.05,39119.81,29400.0,9719.81,South,Chennai,Cash,Cancelled
+ORD-10399,2025-11-01,C042,Arjun Singh,P103,Headphones,Electronics,3,3145.38,0.0,9436.14,4950.0,4486.14,North,Jaipur,Net Banking,Completed
+ORD-10354,2025-11-03,C020,Sneha Reddy,P401,Running Shoes,Fashion,1,4604.23,0.05,4374.02,2475.0,1899.02,South,Bengaluru,Credit Card,Completed
+ORD-10259,2025-11-05,C043,Isha Sharma,P104,Smart Watch,Electronics,5,8166.55,0.05,38791.11,26000.0,12791.11,East,Patna,Cash,Completed
+ORD-10269,2025-11-05,C007,Diya Sharma,P501,Mixer Grinder,Appliances,3,5130.62,0.05,14622.27,10608.0,4014.27,East,Patna,Cash,Completed
+ORD-10175,2025-11-06,C053,Vikram Iyer,P502,Air Fryer,Appliances,4,6661.06,0.05,25312.03,18480.0,6832.03,West,Ahmedabad,Net Banking,Completed
+ORD-10310,2025-11-08,C019,Sneha Sharma,P403,Jacket,Fashion,5,3703.96,0.0,18519.8,9880.0,8639.8,West,Ahmedabad,Credit Card,Completed
+ORD-10249,2025-11-09,C016,Rohan Das,P202,Study Desk,Furniture,4,11931.19,0.0,47724.76,29760.0,17964.76,South,Chennai,UPI,Completed
+ORD-10197,2025-11-13,C035,Meera Iyer,P502,Air Fryer,Appliances,2,6713.0,0.0,13426.0,9240.0,4186.0,North,Chandigarh,Cash,Completed
+ORD-10299,2025-11-13,C012,Diya Singh,P502,Air Fryer,Appliances,3,7049.85,0.05,20092.07,13860.0,6232.07,North,Jaipur,Credit Card,Cancelled
+ORD-10396,2025-11-15,C005,Aarav Iyer,P502,Air Fryer,Appliances,2,7004.18,0.0,14008.36,9240.0,4768.36,North,Delhi,UPI,Completed
+ORD-10076,2025-11-16,C054,Vikram Singh,P302,Pen Set,Stationery,4,391.98,0.0,1567.92,640.0,927.92,West,Pune,Credit Card,Completed
+ORD-10180,2025-11-18,C047,Isha Iyer,P203,Bookshelf,Furniture,2,6278.71,0.0,12557.42,6960.0,5597.42,West,Pune,UPI,Completed
+ORD-10288,2025-11-18,C027,Kabir Patel,P201,Office Chair,Furniture,3,7843.57,0.05,22354.17,13500.0,8854.17,South,Bengaluru,UPI,Returned
+ORD-10288,2025-11-18,C027,Kabir Patel,P403,Jacket,Fashion,1,3906.96,0.0,3906.96,1976.0,1930.96,South,Bengaluru,UPI,Returned
+ORD-10180,2025-11-18,C047,Isha Iyer,P104,Smart Watch,Electronics,1,7946.01,0.0,7946.01,5200.0,2746.01,West,Pune,UPI,Completed
+ORD-10288,2025-11-18,C027,Kabir Patel,P501,Mixer Grinder,Appliances,4,5272.39,0.1,18980.6,14144.0,4836.6,South,Bengaluru,UPI,Returned
+ORD-10357,2025-11-20,C011,Diya Iyer,P502,Air Fryer,Appliances,1,6708.49,0.0,6708.49,4620.0,2088.49,East,Bhubaneswar,Net Banking,Cancelled
+ORD-10088,2025-11-21,C034,Meera Das,P202,Study Desk,Furniture,2,12359.06,0.05,23482.21,14880.0,8602.21,West,Pune,Debit Card,Completed
+ORD-10088,2025-11-21,C034,Meera Das,P402,Backpack,Fashion,2,2107.18,0.0,4214.36,2200.0,2014.36,West,Pune,Debit Card,Completed
+ORD-10088,2025-11-21,C034,Meera Das,P102,Smartphone,Electronics,2,24785.07,0.0,49570.14,37500.0,12070.14,West,Pune,Debit Card,Completed
+ORD-10284,2025-11-23,C058,Priya Das,P502,Air Fryer,Appliances,4,7223.62,0.05,27449.76,18480.0,8969.76,East,Bhubaneswar,Net Banking,Completed
+ORD-10394,2025-11-23,C058,Priya Das,P302,Pen Set,Stationery,5,417.78,0.05,1984.45,800.0,1184.45,East,Bhubaneswar,Cash,Completed
+ORD-10415,2025-11-24,C018,Rohan Singh,P303,Printer Paper,Stationery,1,532.64,0.2,426.11,385.0,41.11,West,Mumbai,Debit Card,Completed
+ORD-10120,2025-11-24,C019,Sneha Sharma,P403,Jacket,Fashion,4,3792.63,0.05,14411.99,7904.0,6507.99,West,Ahmedabad,Net Banking,Cancelled
+ORD-10120,2025-11-24,C019,Sneha Sharma,P502,Air Fryer,Appliances,4,7101.37,0.0,28405.48,18480.0,9925.48,West,Ahmedabad,Net Banking,Cancelled
+ORD-10415,2025-11-24,C018,Rohan Singh,P503,Water Purifier,Appliances,5,14437.07,0.15,61357.55,49000.0,12357.55,West,Mumbai,Debit Card,Completed
+ORD-10225,2025-11-25,C008,Diya Reddy,P103,Headphones,Electronics,3,3076.13,0.0,9228.39,4950.0,4278.39,East,Patna,Credit Card,Completed
+ORD-10225,2025-11-25,C008,Diya Reddy,P503,Water Purifier,Appliances,4,13775.63,0.0,55102.52,39200.0,15902.52,East,Patna,Credit Card,Completed
+ORD-10225,2025-11-25,C008,Diya Reddy,P301,Notebook Pack,Stationery,3,245.88,0.1,663.88,337.5,326.38,East,Patna,Credit Card,Completed
+ORD-10239,2025-11-25,C011,Diya Iyer,P201,Office Chair,Furniture,4,7330.43,0.0,29321.72,18000.0,11321.72,East,Bhubaneswar,Cash,Completed
+ORD-10221,2025-11-26,C050,Vikram Reddy,P101,Laptop,Electronics,4,57232.46,0.2,183143.87,158400.0,24743.87,East,Kolkata,Debit Card,Returned
+ORD-10221,2025-11-26,C050,Vikram Reddy,P301,Notebook Pack,Stationery,5,251.26,0.0,1256.3,562.5,693.8,East,Kolkata,Debit Card,Returned
+ORD-10221,2025-11-26,C050,Vikram Reddy,P503,Water Purifier,Appliances,1,14159.36,0.05,13451.39,9800.0,3651.39,East,Kolkata,Debit Card,Returned
+ORD-10085,2025-11-27,C041,Arjun Iyer,P101,Laptop,Electronics,1,52300.93,0.0,52300.93,39600.0,12700.93,West,Pune,Debit Card,Completed
+ORD-10085,2025-11-27,C041,Arjun Iyer,P104,Smart Watch,Electronics,4,7710.56,0.15,26215.9,20800.0,5415.9,West,Pune,Debit Card,Completed
+ORD-10211,2025-11-28,C020,Sneha Reddy,P104,Smart Watch,Electronics,3,8388.5,0.2,20132.4,15600.0,4532.4,South,Bengaluru,Credit Card,Completed
+ORD-10211,2025-11-28,C020,Sneha Reddy,P201,Office Chair,Furniture,5,7723.84,0.0,38619.2,22500.0,16119.2,South,Bengaluru,Credit Card,Completed
+ORD-10143,2025-11-28,C044,Isha Reddy,P503,Water Purifier,Appliances,3,13946.55,0.1,37655.68,29400.0,8255.68,North,Delhi,Credit Card,Completed
+ORD-10274,2025-11-28,C034,Meera Das,P401,Running Shoes,Fashion,1,4494.2,0.0,4494.2,2475.0,2019.2,West,Pune,Debit Card,Cancelled
+ORD-10296,2025-12-03,C055,Priya Sharma,P503,Water Purifier,Appliances,3,14354.84,0.0,43064.52,29400.0,13664.52,South,Hyderabad,Debit Card,Completed
+ORD-10282,2025-12-04,C009,Diya Patel,P302,Pen Set,Stationery,2,412.63,0.0,825.26,320.0,505.26,East,Kolkata,Credit Card,Completed
+ORD-10341,2025-12-10,C026,Kabir Reddy,P501,Mixer Grinder,Appliances,5,5021.65,0.0,25108.25,17680.0,7428.25,West,Mumbai,Cash,Completed
+ORD-10341,2025-12-10,C026,Kabir Reddy,P104,Smart Watch,Electronics,3,8014.3,0.0,24042.9,15600.0,8442.9,West,Mumbai,Cash,Completed
+ORD-10380,2025-12-11,C046,Isha Das,P302,Pen Set,Stationery,3,399.34,0.05,1138.12,480.0,658.12,South,Hyderabad,Credit Card,Completed
+ORD-10380,2025-12-11,C046,Isha Das,P303,Printer Paper,Stationery,5,540.31,0.0,2701.55,1925.0,776.55,South,Hyderabad,Credit Card,Completed
+ORD-10075,2025-12-11,C039,Arjun Patel,P403,Jacket,Fashion,2,3699.34,0.0,7398.68,3952.0,3446.68,South,Chennai,Net Banking,Completed
+ORD-10101,2025-12-11,C016,Rohan Das,P401,Running Shoes,Fashion,2,4407.65,0.1,7933.77,4950.0,2983.77,South,Chennai,Credit Card,Completed
+ORD-10057,2025-12-11,C037,Arjun Sharma,P503,Water Purifier,Appliances,4,14287.57,0.0,57150.28,39200.0,17950.28,South,Chennai,UPI,Completed
+ORD-10006,2025-12-13,C022,Sneha Das,P502,Air Fryer,Appliances,4,7195.13,0.1,25902.47,18480.0,7422.47,East,Bhubaneswar,Credit Card,Completed
+ORD-10207,2025-12-13,C031,Meera Sharma,P103,Headphones,Electronics,1,2850.17,0.05,2707.66,1650.0,1057.66,West,Ahmedabad,Debit Card,Completed
+ORD-10366,2025-12-14,C057,Priya Patel,P102,Smartphone,Electronics,4,23990.48,0.0,95961.92,75000.0,20961.92,East,Bhubaneswar,UPI,Completed
+ORD-10223,2025-12-16,C008,Diya Reddy,P203,Bookshelf,Furniture,2,5978.35,0.15,10163.19,6960.0,3203.19,East,Patna,Cash,Completed
+ORD-10335,2025-12-16,C060,Priya Singh,P101,Laptop,Electronics,4,53070.51,0.05,201667.94,158400.0,43267.94,North,Delhi,Debit Card,Returned
+ORD-10234,2025-12-20,C014,Rohan Reddy,P203,Bookshelf,Furniture,2,5820.11,0.1,10476.2,6960.0,3516.2,South,Hyderabad,UPI,Completed
+ORD-10068,2025-12-21,C030,Kabir Singh,P203,Bookshelf,Furniture,2,6181.24,0.15,10508.11,6960.0,3548.11,East,Patna,Credit Card,Completed
+ORD-10067,2025-12-24,C010,Diya Das,P303,Printer Paper,Stationery,5,576.7,0.05,2739.32,1925.0,814.32,West,Pune,Credit Card,Completed
+ORD-10067,2025-12-24,C010,Diya Das,P202,Study Desk,Furniture,1,11449.14,0.1,10304.23,7440.0,2864.23,West,Pune,Credit Card,Completed
+ORD-10264,2025-12-25,C025,Kabir Sharma,P104,Smart Watch,Electronics,3,8064.35,0.0,24193.05,15600.0,8593.05,East,Patna,Credit Card,Completed
+ORD-10059,2025-12-26,C010,Diya Das,P301,Notebook Pack,Stationery,2,248.34,0.05,471.85,225.0,246.85,West,Pune,Net Banking,Completed
+ORD-10059,2025-12-26,C010,Diya Das,P103,Headphones,Electronics,5,2874.01,0.1,12933.05,8250.0,4683.05,West,Pune,Net Banking,Completed
+ORD-10059,2025-12-26,C010,Diya Das,P303,Printer Paper,Stationery,5,532.45,0.15,2262.91,1925.0,337.91,West,Pune,Net Banking,Completed
+ORD-10131,2025-12-27,C052,Vikram Das,P502,Air Fryer,Appliances,2,7262.56,0.2,11620.1,9240.0,2380.1,West,Mumbai,UPI,Completed
+ORD-10303,2025-12-28,C011,Diya Iyer,P301,Notebook Pack,Stationery,3,243.14,0.1,656.48,337.5,318.98,East,Bhubaneswar,Debit Card,Completed
+ORD-10303,2025-12-28,C011,Diya Iyer,P102,Smartphone,Electronics,5,24736.06,0.05,117496.29,93750.0,23746.29,East,Bhubaneswar,Debit Card,Completed
+ORD-10419,2025-12-30,C035,Meera Iyer,P203,Bookshelf,Furniture,1,6000.73,0.0,6000.73,3480.0,2520.73,North,Chandigarh,Net Banking,Returned
+ORD-10419,2025-12-30,C035,Meera Iyer,P401,Running Shoes,Fashion,3,4276.8,0.0,12830.4,7425.0,5405.4,North,Chandigarh,Net Banking,Returned
+ORD-10419,2025-12-30,C035,Meera Iyer,P104,Smart Watch,Electronics,5,7797.18,0.0,38985.9,26000.0,12985.9,North,Chandigarh,Net Banking,Returned
+ORD-10337,2025-12-31,C052,Vikram Das,P101,Laptop,Electronics,4,55493.84,0.1,199777.82,158400.0,41377.82,West,Mumbai,Debit Card,Completed

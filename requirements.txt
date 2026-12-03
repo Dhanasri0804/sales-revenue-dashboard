@@ -1,0 +1,8 @@
+Flask
+pandas
+numpy
+plotly
+SQLAlchemy
+openpyxl
+xlrd
+reportlab
